@@ -1,0 +1,22 @@
+{
+  "author": "Mauro Alfonso Montenegro",
+  "python": "3.12.14",
+  "python_packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "CLASS_release": "3.3.4.0",
+  "original_pdf_sha256": "a9d59f65215ea722b09c63bfbf1ad50ddc313e15bcf7ec32e1b906c5841ccd6e",
+  "original_archive_sha256": "8e483006506acd4b16ff70959662aa3c1fae72ecb372d71c9d5cc277738c2240",
+  "class_tarball_sha256": "9696ae51ac759315cee62ba1fe223f2a6bc0c89eff8ee542c02fbb6597a37fff",
+  "primary_model_refits": 5,
+  "primary_numerical_settings": 3,
+  "continuous_profile_draws": 64,
+  "new_fixed_profile_forecasts": 128,
+  "historical_forecasts_with_surviving_coordinates": 40,
+  "historical_forecasts_with_unavailable_states": 88
+}

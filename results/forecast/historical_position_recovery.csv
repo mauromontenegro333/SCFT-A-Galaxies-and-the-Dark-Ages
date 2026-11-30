@@ -1,0 +1,129 @@
+model,chain,original_step,status,raw_folder,D4_k3
+GR,1,19,direct replay of surviving state,original-positions/GR/c1-s19,0.9974586172887937
+GR,1,56,direct replay of surviving state,original-positions/GR/c1-s56,0.9974557456272508
+GR,1,81,direct replay of surviving state,original-positions/GR/c1-s81,0.9974354084881186
+GR,1,108,direct replay of surviving state,original-positions/GR/c1-s108,0.9974677022057781
+GR,1,113,direct replay of surviving state,original-positions/GR/c1-s113,0.9974849914891418
+GR,1,142,direct replay of surviving state,original-positions/GR/c1-s142,0.9974021968767591
+GR,1,160,state unavailable,,
+GR,1,187,state unavailable,,
+GR,1,223,state unavailable,,
+GR,1,245,state unavailable,,
+GR,1,263,state unavailable,,
+GR,1,285,state unavailable,,
+GR,1,297,state unavailable,,
+GR,1,327,state unavailable,,
+GR,1,344,state unavailable,,
+GR,1,382,state unavailable,,
+GR,2,37,direct replay of surviving state,original-positions/GR/c2-s37,0.9974258719631707
+GR,2,51,direct replay of surviving state,original-positions/GR/c2-s51,0.9975503133257699
+GR,2,79,direct replay of surviving state,original-positions/GR/c2-s79,0.9975135673813766
+GR,2,92,direct replay of surviving state,original-positions/GR/c2-s92,0.9974920589652633
+GR,2,113,direct replay of surviving state,original-positions/GR/c2-s113,0.9973966872904345
+GR,2,132,same parameters in new direct solve,posterior/GR/c2-s132,0.9975673982373554
+GR,2,168,state unavailable,,
+GR,2,194,state unavailable,,
+GR,2,216,state unavailable,,
+GR,2,242,state unavailable,,
+GR,2,250,state unavailable,,
+GR,2,282,state unavailable,,
+GR,2,293,state unavailable,,
+GR,2,318,state unavailable,,
+GR,2,342,state unavailable,,
+GR,2,371,state unavailable,,
+GR,3,29,direct replay of surviving state,original-positions/GR/c3-s29,0.9974749533581205
+GR,3,53,direct replay of surviving state,original-positions/GR/c3-s53,0.9974154401044415
+GR,3,67,direct replay of surviving state,original-positions/GR/c3-s67,0.9974665294679245
+GR,3,106,direct replay of surviving state,original-positions/GR/c3-s106,0.9974644106405297
+GR,3,123,direct replay of surviving state,original-positions/GR/c3-s123,0.9974546498049593
+GR,3,145,state unavailable,,
+GR,3,177,state unavailable,,
+GR,3,183,state unavailable,,
+GR,3,211,state unavailable,,
+GR,3,232,state unavailable,,
+GR,3,255,state unavailable,,
+GR,3,283,state unavailable,,
+GR,3,297,state unavailable,,
+GR,3,328,state unavailable,,
+GR,3,351,state unavailable,,
+GR,3,383,state unavailable,,
+GR,4,23,direct replay of surviving state,original-positions/GR/c4-s23,0.9974136004054074
+GR,4,61,direct replay of surviving state,original-positions/GR/c4-s61,0.9975113662792584
+GR,4,73,direct replay of surviving state,original-positions/GR/c4-s73,0.9974192319099933
+GR,4,87,direct replay of surviving state,original-positions/GR/c4-s87,0.9975162395340349
+GR,4,110,direct replay of surviving state,original-positions/GR/c4-s110,0.9973997301068007
+GR,4,141,direct replay of surviving state,original-positions/GR/c4-s141,0.9975408771786989
+GR,4,174,state unavailable,,
+GR,4,184,state unavailable,,
+GR,4,217,state unavailable,,
+GR,4,224,state unavailable,,
+GR,4,266,state unavailable,,
+GR,4,272,state unavailable,,
+GR,4,313,state unavailable,,
+GR,4,335,state unavailable,,
+GR,4,358,state unavailable,,
+GR,4,384,state unavailable,,
+SCFT-4096-1000,1,22,same parameters in new direct solve,posterior/SCFT-4096-1000/c1-s22,0.9454791719576766
+SCFT-4096-1000,1,102,direct replay of surviving state,original-positions/SCFT-4096-1000/c1-s102,0.945423483081186
+SCFT-4096-1000,1,117,direct replay of surviving state,original-positions/SCFT-4096-1000/c1-s117,0.9453165406336559
+SCFT-4096-1000,1,159,direct replay of surviving state,original-positions/SCFT-4096-1000/c1-s159,0.9452452866019054
+SCFT-4096-1000,1,226,state unavailable,,
+SCFT-4096-1000,1,288,state unavailable,,
+SCFT-4096-1000,1,325,state unavailable,,
+SCFT-4096-1000,1,350,state unavailable,,
+SCFT-4096-1000,1,416,state unavailable,,
+SCFT-4096-1000,1,477,state unavailable,,
+SCFT-4096-1000,1,526,state unavailable,,
+SCFT-4096-1000,1,580,state unavailable,,
+SCFT-4096-1000,1,588,state unavailable,,
+SCFT-4096-1000,1,666,state unavailable,,
+SCFT-4096-1000,1,687,state unavailable,,
+SCFT-4096-1000,1,725,state unavailable,,
+SCFT-4096-1000,2,40,same parameters in new direct solve,posterior/SCFT-4096-1000/c2-s41,0.945222983260652
+SCFT-4096-1000,2,64,same parameters in new direct solve,posterior/SCFT-4096-1000/c2-s68,0.9453236374280957
+SCFT-4096-1000,2,156,direct replay of surviving state,original-positions/SCFT-4096-1000/c2-s156,0.9451533280749485
+SCFT-4096-1000,2,169,direct replay of surviving state,original-positions/SCFT-4096-1000/c2-s169,0.9454111473458536
+SCFT-4096-1000,2,217,direct replay of surviving state,original-positions/SCFT-4096-1000/c2-s217,0.9454742073077244
+SCFT-4096-1000,2,294,state unavailable,,
+SCFT-4096-1000,2,302,state unavailable,,
+SCFT-4096-1000,2,363,state unavailable,,
+SCFT-4096-1000,2,438,state unavailable,,
+SCFT-4096-1000,2,458,state unavailable,,
+SCFT-4096-1000,2,507,state unavailable,,
+SCFT-4096-1000,2,567,state unavailable,,
+SCFT-4096-1000,2,620,state unavailable,,
+SCFT-4096-1000,2,654,state unavailable,,
+SCFT-4096-1000,2,702,state unavailable,,
+SCFT-4096-1000,2,740,state unavailable,,
+SCFT-4096-1000,3,17,direct replay of surviving state,original-positions/SCFT-4096-1000/c3-s17,0.9454204990744235
+SCFT-4096-1000,3,80,same parameters in new direct solve,posterior/SCFT-4096-1000/c3-s80,0.9452660837267975
+SCFT-4096-1000,3,147,direct replay of surviving state,original-positions/SCFT-4096-1000/c3-s147,0.945463020261938
+SCFT-4096-1000,3,165,direct replay of surviving state,original-positions/SCFT-4096-1000/c3-s165,0.9452665338630665
+SCFT-4096-1000,3,244,state unavailable,,
+SCFT-4096-1000,3,286,state unavailable,,
+SCFT-4096-1000,3,322,state unavailable,,
+SCFT-4096-1000,3,363,state unavailable,,
+SCFT-4096-1000,3,412,state unavailable,,
+SCFT-4096-1000,3,448,state unavailable,,
+SCFT-4096-1000,3,493,state unavailable,,
+SCFT-4096-1000,3,552,state unavailable,,
+SCFT-4096-1000,3,623,state unavailable,,
+SCFT-4096-1000,3,640,state unavailable,,
+SCFT-4096-1000,3,708,state unavailable,,
+SCFT-4096-1000,3,738,state unavailable,,
+SCFT-4096-1000,4,45,same parameters in new direct solve,posterior/SCFT-4096-1000/c4-s45,0.9451926210369073
+SCFT-4096-1000,4,79,same parameters in new direct solve,posterior/SCFT-4096-1000/c4-s80,0.9452774493777806
+SCFT-4096-1000,4,123,direct replay of surviving state,original-positions/SCFT-4096-1000/c4-s123,0.9451425797784121
+SCFT-4096-1000,4,195,direct replay of surviving state,original-positions/SCFT-4096-1000/c4-s195,0.9454344810035726
+SCFT-4096-1000,4,233,state unavailable,,
+SCFT-4096-1000,4,274,state unavailable,,
+SCFT-4096-1000,4,328,state unavailable,,
+SCFT-4096-1000,4,348,state unavailable,,
+SCFT-4096-1000,4,420,state unavailable,,
+SCFT-4096-1000,4,485,state unavailable,,
+SCFT-4096-1000,4,532,state unavailable,,
+SCFT-4096-1000,4,535,state unavailable,,
+SCFT-4096-1000,4,593,state unavailable,,
+SCFT-4096-1000,4,638,state unavailable,,
+SCFT-4096-1000,4,698,state unavailable,,
+SCFT-4096-1000,4,750,state unavailable,,

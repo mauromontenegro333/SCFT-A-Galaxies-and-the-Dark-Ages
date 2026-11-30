@@ -1,0 +1,12 @@
+{
+  "momentum_r": "0",
+  "momentum_theta": "0",
+  "momentum_phi": "0",
+  "trace": "0",
+  "extrinsic_norm": "0",
+  "optical_radial": "0",
+  "optical_polar": "0",
+  "finite_counterterm": "0",
+  "homogeneous_charge_response": "0",
+  "homogeneous_lapse_response": "0"
+}

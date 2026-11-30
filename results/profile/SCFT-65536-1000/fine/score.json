@@ -1,0 +1,14 @@
+{
+  "model": "SCFT-65536-1000",
+  "D": 651.2417550410942,
+  "lensing_chi2": 9.156597141865573,
+  "nodes": 24577,
+  "start_large_k_at_tau_h_over_tau_k": 0.025,
+  "start_small_k_at_tau_c_over_tau_h": 0.00055,
+  "tol_perturbations_integration": 1e-06,
+  "l_max_g": 40,
+  "l_max_pol_g": 32,
+  "l_max_ur": 48,
+  "l_linstep": 14,
+  "l_logstep": 1.045
+}

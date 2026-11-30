@@ -1,0 +1,20 @@
+{
+  "galaxies": 149,
+  "radii": 3137,
+  "evaluation_galaxies": 29,
+  "evaluation_radii": 298,
+  "clock_curve_wins_over_median_NFW": 22,
+  "exact_two_sided_sign_probability": "545599/67108864",
+  "sharp_profile_KiDS_chi2": 27.759089997019963,
+  "historical_selected_states": {
+    "direct replay of surviving state": 33,
+    "state unavailable": 88,
+    "same parameters in new direct solve": 7
+  },
+  "fixed_profile_posterior_forecasts_checked": 128,
+  "refit_primary_spectrum_checks": 15,
+  "continuous_profile_primary_and_velocity_pairs_checked": 64,
+  "four_band_design_cases_checked": 30,
+  "independent_DBI_formulation_pairs_checked": 3,
+  "all_checks_passed": true
+}
