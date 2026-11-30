@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite Mauro Alfonso Montenegro and the research article when using these calculations."
-title: "Can one gravitational clock span galaxies and the cosmic dark ages? Rotation curves, angular momentum and a profile-dependent 21-cm forecast"
+title: "A Single Gravitational Clock for Dark Matter and Dark Energy"
 type: dataset
 authors:
   - family-names: Montenegro
     given-names: Mauro Alfonso
-version: "1.0"
+version: "1.1.0"

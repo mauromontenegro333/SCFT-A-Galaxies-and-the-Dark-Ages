@@ -25,7 +25,7 @@ def curve():
     ax.set_yticks(y,labels=a.name,fontsize=6.7);ax.tick_params(axis='y',length=0)
     ax.set_xlabel('Halo minus clock mean squared log-speed error (dex²)')
     ax.legend(loc='lower right',frameon=False)
-    ax.grid(axis='x',alpha=.15);f.savefig(FIG/'Fig12.pdf');plt.close(f)
+    ax.grid(axis='x',alpha=.15);f.savefig(FIG/'curve_audit.pdf');plt.close(f)
 def spin():
     a=pd.read_csv(OUT/'spin/DDO154.csv');xx=a.r_kpc/1.48
     f,axes=plt.subplots(1,2,figsize=(7,2.8),layout='constrained')
@@ -37,7 +37,7 @@ def spin():
     b.legend(frameon=False,fontsize=8)
     for ax in axes:
         ax.axhline(0,color=INK,lw=.6);ax.set(xlabel=r'Radius $r/r_c$',xlim=(0,1));ax.grid(axis='y',alpha=.15)
-    f.savefig(FIG/'Fig13.pdf');plt.close(f)
+    f.savefig(FIG/'spin_optics.pdf');plt.close(f)
 def cosmology():
     ds=pd.read_csv(OUT/'continuous/draws.csv')
     fits={p.parent.name:json.loads(p.read_text()) for p in (OUT/'profile').glob('*/fit.json')}
@@ -53,7 +53,7 @@ def cosmology():
     b.axhline(g,ls='--',color=INK,lw=.85,label='Matched ΛCDM');b.legend(frameon=False,fontsize=8)
     b.set_ylabel(r'21-cm double ratio $\mathcal{D}_4$')
     for ax in (a,b):ax.set(xticks=[10,12,14,16],xlabel=r'$\log_2(1/\lambda)$');ax.grid(axis='y',alpha=.15)
-    f.savefig(FIG/'Fig6.pdf');plt.close(f)
+    f.savefig(FIG/'continuous_profile.pdf');plt.close(f)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--partial',action='store_true');args=p.parse_args()
     curve();spin()

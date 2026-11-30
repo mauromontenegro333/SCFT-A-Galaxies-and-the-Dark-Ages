@@ -1,13 +1,13 @@
-# Can one gravitational clock span galaxies and the cosmic dark ages?
+# A Single Gravitational Clock for Dark Matter and Dark Energy
 
 **Mauro Alfonso Montenegro**  
-Rotation curves, angular momentum and a profile-dependent 21-cm forecast
+Cosmological and galactic tests of Space Clock Field Theory
 
 [Read the article](manuscript/main.pdf) · [Complete mathematical supplement, 222 pages](supplements/ESM_1_Complete_Mathematical_Supplement.pdf) · [Clock-embedding proofs, 8 pages](supplements/ESM_2_Clock_Embedding_Proofs.pdf)
 
-[**Download all source code, analysis inputs and numerical outputs**](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/download/v1.0.0/SCFT_A_Discover_Space_Repository.zip)
+[**Download all source code, analysis inputs and numerical outputs**](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip)
 
-This repository accompanies a Research article prepared for *Discover Space*. It contains the current article, its two supplements, editable source and figures, the numerical results, and the inputs needed to reproduce the new calculations.
+Space Clock Field Theory proposes that one gravitational clock field supplies a clustering component and drives late-time accelerated expansion. This repository accompanies Mauro Alfonso Montenegro's tests of that proposal in a Research article prepared for *Discover Space*. It contains the current article, its two supplements, editable source and figures, the numerical results, and the inputs needed to reproduce the new calculations.
 
 ## Findings
 
@@ -25,15 +25,15 @@ Across 298 measured radii in 29 SPARC galaxies, the lens-calibrated isolated clo
 | Fixed and continuously varied profile forecasts | [128 fixed-profile forecasts](results/forecast/posterior.csv) · [64 joint draws](results/continuous/draws.csv) |
 | Galaxy initial data, symbolic identities and loop integrals | [Rotating cores](results/spin) · [Algebra](results/algebra) · [Quantum budget](results/radiative) |
 | Competing relativistic model and measurement forecast | [DBI checks](results/DBI) · [Array designs](results/survey) · [Time-history checks](results/histories) |
-| Solver outputs and cache | [Raw-file checksum index](data/Manifest.csv) · [Complete likelihood features in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/download/v1.0.0/SCFT_A_Discover_Space_Repository.zip) |
-| Code, inputs and credits | [Analysis](code) · [All inputs in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/download/v1.0.0/SCFT_A_Discover_Space_Repository.zip) · [Upstream data sources](DATA_SOURCES.md) |
+| Solver outputs and cache | [Raw-file checksum index](data/Manifest.csv) · [Complete likelihood features in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip) |
+| Code, inputs and credits | [Analysis](code) · [All inputs in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip) · [Upstream data sources](DATA_SOURCES.md) |
 | Verification | [Raw-output audit](results/verification.json) |
 
 The 128 new fixed-profile forecasts, all 64 continuous-profile calculations, and their raw numerical outputs are included. The earlier forecast selection is tracked separately. Forty historical positions have recoverable coordinates and 88 have missing states. The two local DBI optimization searches retain the final physical solutions and line-search records. Their temporary spectra at optimizer stencils can be regenerated. The 222-page mathematical supplement incorporates earlier work as part of its derivation history.
 
 ## Use the files
 
-The manuscript ZIP is self-contained. Extract it and run pdfLaTeX on main.tex until the references resolve. Upload the cover letter and supplementary PDFs separately in the journal portal. The author should review the final proof and complete the personal declarations in the submission system. [Discover Space submission guidelines](https://link.springer.com/journal/11038/submission-guidelines)
+The manuscript ZIP is self-contained. Extract it and run pdfLaTeX on `SCFT_A_Dark_Matter_and_Dark_Energy.tex` until the references resolve. Upload the cover letter and supplementary PDFs separately in the journal portal. The author should review the final proof and complete the personal declarations in the submission system. [Discover Space submission guidelines](https://link.springer.com/journal/11038/submission-guidelines)
 
 Download and extract the complete research archive linked above to use the reproduction and verification commands below. The raw volumes, optimizer cache, run logs and required upstream inputs are distributed in that archive. All new measurements, result tables, figures and analysis scripts can also be browsed in this checkout.
 
