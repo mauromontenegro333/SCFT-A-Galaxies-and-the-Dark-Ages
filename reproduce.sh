@@ -8,6 +8,10 @@ if [ -n "$(ls -A "$run_dir")" ]; then
     exit 2
 fi
 cp -R "$package_dir/code" "$package_dir/manuscript" "$package_dir/inputs" "$run_dir/"
+mkdir -p "$run_dir/gravitational-clock"
+for project_item in analysis measurements results paper reproduce.sh requirements.txt; do
+    cp -R "$package_dir/gravitational-clock/$project_item" "$run_dir/gravitational-clock/"
+done
 cd "$run_dir"
 export SCFT_EARLY="$run_dir/inputs/early/SCFT_A_Boltzmann_Research"
 export SCFT_RECOVERY="$run_dir/inputs/recovered"
@@ -37,4 +41,8 @@ python3 code/dbi_match.py
 python3 code/index_cache.py
 python3 code/figures.py
 python3 code/verify_results.py
+bash gravitational-clock/reproduce.sh
+for figure in Matched_Disks Calibration Clock_Orbits; do
+    cp "gravitational-clock/paper/figures/$figure.pdf" manuscript/figures/
+done
 (cd manuscript && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex)

@@ -1,0 +1,88 @@
+{
+  "disks": 149,
+  "n_b_and_2b_in_range": 131,
+  "direct_projection_max_relative_discrepancy": 5.551115123125783e-16,
+  "max_relative_velocity_replay_error": 1.5271117703719028e-12,
+  "logarithmic_test_error": 2.220446049250313e-16,
+  "median_deficit_fraction_at_b": 0.2468758204571999,
+  "examples": [
+    {
+      "name": "DDO154",
+      "cohort": "training120",
+      "aperture": "b",
+      "R_kpc": 2.0531486414122555,
+      "b_kpc": 2.0531486414122555,
+      "mass_solar": 392250000.0000001,
+      "inclination_deg": 64.0,
+      "matching_radius_kpc": 5.92,
+      "Rlast_kpc": 5.92,
+      "model_circular_speed_kms": 39.99043341614487,
+      "kappa2_over_Omega2": 2.950049554135772,
+      "disk_arcsec": 0.017266627120133993,
+      "halo_arcsec": 0.025112401240234988,
+      "difference_arcsec": 0.007845774120100997,
+      "contribution_inside_matching_radius_arcsec": 0.007720079449027973,
+      "fraction_relative_to_halo": 0.31242628074652334
+    },
+    {
+      "name": "NGC2403",
+      "cohort": "training120",
+      "aperture": "b",
+      "R_kpc": 2.464633608547893,
+      "b_kpc": 2.464633608547893,
+      "mass_solar": 9275170000.0,
+      "inclination_deg": 63.0,
+      "matching_radius_kpc": 20.87,
+      "Rlast_kpc": 20.87,
+      "model_circular_speed_kms": 102.25351212132021,
+      "kappa2_over_Omega2": 2.8116253081983045,
+      "disk_arcsec": 0.11852732800343511,
+      "halo_arcsec": 0.14793702010791335,
+      "difference_arcsec": 0.02940969210447824,
+      "contribution_inside_matching_radius_arcsec": 0.029385003958568308,
+      "fraction_relative_to_halo": 0.19879873261625253
+    }
+  ],
+  "orbits": {
+    "DDO154": {
+      "min_R_over_b": 0.9901444653078929,
+      "max_R_over_b": 1.01,
+      "max_energy_drift": 3.3306690738754696e-16,
+      "azimuthal_revolutions": 9.9976827714936,
+      "kappa2_over_Omega2": 2.950049554135772
+    },
+    "NGC2403": {
+      "min_R_over_b": 0.9901504908371739,
+      "max_R_over_b": 1.01,
+      "max_energy_drift": 3.3306690738754696e-16,
+      "azimuthal_revolutions": 10.001092162844259,
+      "kappa2_over_Omega2": 2.8116253081983045
+    }
+  },
+  "clock_examples": [
+    {
+      "name": "DDO154",
+      "outer_R_kpc": 5.92,
+      "Vlast_kms": 45.5,
+      "period_Gyr": 0.7993495900390369,
+      "min_mean_optical_distance_Mpc": 4.192845885537985,
+      "assumed_max_mean_optical_kpc": 100,
+      "required_mean_Qgamma": 1.035617725827237,
+      "gamma_lower": 1.0345831426845526,
+      "sup_tilt_speed_over_c_lower": 0.256392047981144,
+      "upper_plateau_proper_time_fraction_if_Q_le_1p04": 0.11236600442982125
+    },
+    {
+      "name": "NGC2403",
+      "outer_R_kpc": 20.87,
+      "Vlast_kms": 134.0,
+      "period_Gyr": 0.9568505199390112,
+      "min_mean_optical_distance_Mpc": 5.018988957516372,
+      "assumed_max_mean_optical_kpc": 100,
+      "required_mean_Qgamma": 1.0357569492053513,
+      "gamma_lower": 1.0347222269783731,
+      "sup_tilt_speed_over_c_lower": 0.2568813483773888,
+      "upper_plateau_proper_time_fraction_if_Q_le_1p04": 0.10879617422176129
+    }
+  ]
+}

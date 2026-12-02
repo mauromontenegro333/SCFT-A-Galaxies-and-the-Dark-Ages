@@ -27,3 +27,7 @@ The release includes measurement tables, binnings and covariance information use
 ## Earlier dual-time manuscripts
 
 The internal-time and orbital-motion derivations revise the arguments in the author-supplied 49-page *Dual Time Cosmology* submission (Secs. 5.0.4 and 5.3–5.5), 20-page *The Duality of Time* (Secs. 7 and 11), and 29-page *Dual Time Cosmology* (Sec. 1.2 and the single-metric lapse analysis). The new results use the single-metric SCFT-A action in the current article. A public record documents the earlier dual-time proposal and its associated data. [Earlier manuscript](https://doi.org/10.21203/rs.3.rs-7167213/v1) · [Earlier replication archive](https://doi.org/10.5281/zenodo.16820741)
+
+## Disk deflection and rotation-to-lensing calibration
+
+The imported analysis supplies the SPARC rotation curves and baryonic templates, the KiDS stack and covariance, and the adopted cosmological-fit inputs. Its source inventory records the selections and the distinction between measured and predicted quantities. [Disk and lensing data sources](gravitational-clock/documentation/Data_Sources.md) · [Measurement tables](gravitational-clock/measurements)

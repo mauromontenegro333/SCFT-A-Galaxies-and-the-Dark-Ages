@@ -1,0 +1,74 @@
+{
+  "count_disks": 131,
+  "quadrature_face_on_relative_error": 1.6653345369377348e-15,
+  "reflection_max_abs_arcsec": 3.3306690738754696e-16,
+  "step_comparison_max_abs_arcsec": 2.2375780117656063e-09,
+  "quartiles_cross_abs_arcsec": [
+    0.0009879211154380377,
+    0.003928395943889175,
+    0.01113570497327514
+  ],
+  "positive": 46,
+  "examples": [
+    {
+      "name": "DDO154",
+      "b_kpc": 2.0531486414122555,
+      "inclination_deg": 64.0,
+      "source_angle_deg": 45,
+      "cutoff_factor": 1.0,
+      "Newtonian_disk_cross_arcsec": 0.0005177769410660276,
+      "clock_excess_cross_arcsec": 4.0343167583291926e-05,
+      "total_clock_cross_arcsec": 0.0005581201086493195,
+      "matched_spherical_excess_cross_arcsec": 0.0,
+      "spherical_total_cross_arcsec": 0.0005177769410660276,
+      "clock_excess_azimuthal_deflection_arcsec": 0.00534915876426457,
+      "cross_h_over_b_1e4": 4.0343138691956184e-05,
+      "cross_h_over_b_5e5": 4.034316036045799e-05
+    },
+    {
+      "name": "DDO154",
+      "b_kpc": 2.0531486414122555,
+      "inclination_deg": 64.0,
+      "source_angle_deg": 45,
+      "cutoff_factor": 2.0,
+      "Newtonian_disk_cross_arcsec": 0.0005177769410489056,
+      "clock_excess_cross_arcsec": -3.308840634796386e-06,
+      "total_clock_cross_arcsec": 0.0005144681004141092,
+      "matched_spherical_excess_cross_arcsec": 0.0,
+      "spherical_total_cross_arcsec": 0.0005177769410489056,
+      "clock_excess_azimuthal_deflection_arcsec": 0.005386070652253323,
+      "cross_h_over_b_1e4": -3.3088694198236658e-06,
+      "cross_h_over_b_5e5": -3.308847831053206e-06
+    },
+    {
+      "name": "NGC2403",
+      "b_kpc": 2.464633608547893,
+      "inclination_deg": 63.0,
+      "source_angle_deg": 45,
+      "cutoff_factor": 1.0,
+      "Newtonian_disk_cross_arcsec": 0.009485294323644344,
+      "clock_excess_cross_arcsec": -0.0026904910283226773,
+      "total_clock_cross_arcsec": 0.006794803295321667,
+      "matched_spherical_excess_cross_arcsec": 0.0,
+      "spherical_total_cross_arcsec": 0.009485294323644344,
+      "clock_excess_azimuthal_deflection_arcsec": 0.020006166944762847,
+      "cross_h_over_b_1e4": -0.0026904911083319785,
+      "cross_h_over_b_5e5": -0.0026904910483250026
+    },
+    {
+      "name": "NGC2403",
+      "b_kpc": 2.464633608547893,
+      "inclination_deg": 63.0,
+      "source_angle_deg": 45,
+      "cutoff_factor": 2.0,
+      "Newtonian_disk_cross_arcsec": 0.009485294323897848,
+      "clock_excess_cross_arcsec": -0.0026968485378957054,
+      "total_clock_cross_arcsec": 0.0067884457860021424,
+      "matched_spherical_excess_cross_arcsec": 0.0,
+      "spherical_total_cross_arcsec": 0.009485294323897848,
+      "clock_excess_azimuthal_deflection_arcsec": 0.020012407245175824,
+      "cross_h_over_b_1e4": -0.0026968486180358442,
+      "cross_h_over_b_5e5": -0.00269684855793074
+    }
+  ]
+}

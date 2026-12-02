@@ -26,11 +26,13 @@
 \let\small\normalsize
 \maketitle
 \begin{abstract}
-Space Clock Field Theory proposes a common origin for dark matter and dark energy. The clock's conserved charge supplies a component that can cluster like cold matter. At late times the same field can sustain accelerated expansion. I test both roles in cosmological calculations with zero particle cold dark matter density and zero bare cosmological constant. The initial charge sets the matter abundance, and the clock action specifies the scale of late-time expansion. The original kinetic profile suppresses clustering too strongly. Sharpening it recovers the primary microwave spectra and the withheld lensing reconstruction. At the finest numerical setting the best of four locally refitted profiles improves the primary deviance by less than 0.05 relative to flat \(\Lambda\)CDM. In 22 of 29 galaxies the lens-calibrated clock predicts rotation speeds more accurately across the measured curve than a specified median Navarro--Frenk--White halo. A fully cored halo gives a smaller aggregate error, and the simple AQUAL force law closely reproduces the isolated clock curves. The profiles predict different 21-cm velocity signals, beyond the sensitivity of the two array designs tested. These results establish a classical realization of both dark-sector roles. The observations leave their common physical origin open.
+Space Clock Field Theory proposes that one gravitational clock supplies a clustering component and drives late-time acceleration. I test this proposal with zero particle cold dark matter density and zero bare cosmological constant. Four sharpened kinetic profiles give primary microwave and distance fits close to flat \(\Lambda\)CDM, and predict different baryon-velocity signals in the cosmic dark ages. In isolated galaxies, an acceleration scale fitted to 120 rotation curves differs by less than \(0.425\%\) from the scale fitted to seven gravitational-lensing bins at a stellar mass-to-light ratio of \(0.5\). Both scales miss the shape of the lensing data. In 22 of 29 additional galaxies the lens-calibrated clock gives smaller whole-curve errors than a specified median Navarro--Frenk--White halo, while a fully cored halo gives a smaller aggregate error. For a thin disk in the reduced stationary theory, I prove that a spherical halo matching its rotation produces greater face-on deflection wherever the excess rotation contributes to the ray integral. A flattened source can reproduce both observables. Finally, a regular symmetry-fixed center that retains the isolated clock rate for one outer orbital period requires mean radar distances exceeding \(4.192845\) Mpc for DDO 154 and \(5.018988\) Mpc for NGC 2403 under the stated proper-time bound. Whether the fitted cosmological clock sustains a rotating galaxy and predicts its integrated lensing remains open.
 \end{abstract}
 
 \section{A common origin for dark matter and dark energy}\label{sec:intro}
 Can the gravity that draws matter into galaxies and the accelerated expansion of the late universe arise from the same field? Space Clock Field Theory (SCFT-A) assigns both to a dynamical clock. Its reading \(T\) can differ from the proper time \(t\) of a comoving observer, while baryons and light follow one metric. In an expanding universe the conserved clock charge per unit physical volume falls as \(a^{-3}\), where \(a\) is the scale factor. As that charge dilutes, the clock can approach a state with constant positive density and negative pressure. These two behaviors motivate the identification with dark matter and dark energy. Structure growth tests whether the clock clusters. Distances and expansion rates test the history of its homogeneous stress. Galaxy rotation and lensing probe how the same field responds to a localized distribution of baryons.
+
+Type Ia supernova distances give evidence for accelerated expansion \cite{riess}. Microwave anisotropies constrain a component that clusters before recombination \cite{planck}. In the merging Bullet Cluster the lensing peaks are displaced from the dominant X-ray gas \cite{clowe}. A common-field explanation must account for these observations as well as the different ways in which stars and light sample a galactic gravitational field.
 
 The initial charge fixes the matter-like abundance. The clock action contains the expansion rate \(H_d\) of its late-time de Sitter solution. I track these inputs, together with the distance ruler and the separate acceleration scale used for galaxies, when comparing the model with flat \LCDM.
 
@@ -38,7 +40,7 @@ There are close precedents. A kinetic condensate can produce an approximately pr
 
 The discriminating measurements in this study are the reconstructed microwave lensing power and finite-radius galaxy speeds. I withhold the reconstruction when choosing the cosmological profiles and use galaxy lensing to set one acceleration scale before evaluating the 120 outer speeds. The geometric fits and the original analytical construction provide controls for these tests. I then use a disjoint set of 29 galaxies to test the same outer-speed prescription, construct spherical initial data on the fitted cosmology, and derive an independent dark-age forecast from baryon infall. The proof appendices state the hypotheses for each matching and stability result.
 
-The revised analysis uses four locally refitted kinetic profiles and a continuous sharpness sample in Section~\ref{sec:profilejoint}. Section~\ref{sec:survey} evaluates a four-band radio measurement. Sections~\ref{sec:curvetest}, \ref{sec:spin} and \ref{sec:newbudget} give resolved rotation-curve comparisons, constrained rotating data, and the counterterm sensitivity of the local clock.
+The cosmological analysis uses four locally refitted kinetic profiles and a continuous sharpness sample in Section~\ref{sec:profilejoint}. Section~\ref{sec:survey} evaluates a four-band radio measurement. Sections~\ref{sec:curvetest}, \ref{sec:spin} and \ref{sec:newbudget} give resolved rotation-curve comparisons, constrained rotating data, and the counterterm sensitivity of the local clock. Section~\ref{gc:isolated} derives a light-deflection test at fixed rotation. Section~\ref{gc:calib} transfers a rotation calibration to an independent lensing survey. The orbital-time test in Section~\ref{gc:lifetime} then asks whether the admissible clock rates can connect the disk to the cosmic solution.
 
 \section{Action and assumptions}\label{sec:action}
 I use signature \((-+++)\) and set \(c=\hbar=1\) in field equations. For a timelike clock gradient define its norm \(Q\), unit normal \(u_\mu\), and spatial metric \(h_{\mu\nu}\) by
@@ -66,7 +68,7 @@ With \(\xi=(Q-1)/(3/100)\) and \(S(v)=f(v)/[f(v)+f(1-v)]\), \(f(v)=e^{-1/v}\) fo
 
 The fixed point has \(Q_d=103/100,\ b_d/H_d=80/103,\ \kappa_d/H_d^2=-640/10609,\ \kappa_m/H_d^2=10^{30}\). The spatial regulator is \(\delta=10^{-140}\), the acceleration-tip width is \(\sigma=10^{-6}\), and \(\Sigma_A=1\) for \(Q\le7/4\), falling smoothly to \(1/16\) for \(Q\ge19/10\). The positive floors are \(\nu\ge\delta/(2\kappa_m)\), \(\ell\ge1/(2\kappa_m)\), with \(\eta_R=1/(2\kappa_m)\) and \(\tau_6=\delta^2/\kappa_m^2\). The following normalizations specify the original benchmark. The Einstein coefficient defines \(G_*=(8\pi\Mp^2)^{-1}\). The large-acceleration normalization gives \(G_{\rm N}=(11/10)G_*\). In physical units the fixed relation between scales is \(a_0=cH_d\).
 
-\subsection{The original extended equivalence principle}
+\subsection{The extended equivalence principle}
 In SCFT-A, physical space is the gravitational field as measured on a surface of common clock reading. The proposed extended equivalence principle assigns five descriptions to the same gravitational sector, specified by \((g_{\mu\nu},T)\), its action and its universal coupling to visible matter. \emph{Gravitational field} names the dynamics. \emph{Physical space} names the spatial geometry. \emph{Relativistic aether} names the causal and inertial structure together with the clock-selected rest frame. \emph{Vacuum} names a solution with no visible sources. \emph{Proper acceleration} describes how a specified worldline departs from free fall in that field. These are the five senses of the original postulate in the classical supplement, Sec.~III.
 
 A clock-comoving observer measures spatial separation on a leaf using \(h_{\mu\nu}\). An accelerometer carried along a trajectory with tangent \(w^\mu\) measures the magnitude of \(w^\nu\nabla_\nu w^\mu\). Two freely falling particles can both carry accelerometers reading zero while their separation changes through tidal curvature. An accelerated observer in flat spacetime can record a positive acceleration. The common gravitational field supplies a geometry, an inertial standard and a rule for each measurement. An observer's acceleration also depends on the trajectory and any force maintaining it. The aether in this interpretation introduces no second matter metric. A vacuum solution can have curvature and a nonzero clock gradient. Quantitative predictions require the action in Eq.~\eqref{eq:action}.
@@ -88,7 +90,7 @@ Both signs occur together when \(Q\) and \(H\) fall as the universe expands. Equ
 There is a separate, exact contraction result. On the unbraided interval with \(\K_Q>0\) and \(\K_{QQ}>0\), charge conservation gives \(\dot Q=-3H\K_Q/\K_{QQ}\). On a contracting solution \(H<0\) and \(\dot Q>0\). This proof applies to that unbraided branch. At the exact de Sitter endpoint of the expanding branch, \(H'=Q'=0\) and Eq.~\eqref{eq:recnew} requires a one-sided limit along a specified solution. For the original source-free approach, the classical supplement gives the exact limit \(H_d\,\dd N_T/\dd H=-11250/7519\).
 
 \subsection{What the clock hypothesis adds}
-Earlier relativistic khronon models use a physical foliation to obtain cosmological clustering and a MOND force law \cite{khronon,flanagan}. Timescape cosmology compares clock calibrations in differently expanding regions of an inhomogeneous universe \cite{timescape}. SCFT-A instead asks how two readings along a single homogeneous worldline evolve together. The original proposal \cite{scftaoriginal} assigns space its geometry on the surfaces of fixed \(T\). The rate \(Q\) carries a conserved charge and couples to expansion through \(\B(Q)\Theta\). Spatial differences in that same rate give the acceleration of the clock congruence, \(A_\mu=-D_\mu\ln Q\). Thus the temporal variation, spatial gradient, and stress of one specified field enter three different calculations. A star in free fall follows the common metric. Its orbit depends on the metric obtained by solving the sourced constraints.
+Earlier relativistic khronon models use a physical foliation to obtain cosmological clustering and a MOND force law \cite{khronon,flanagan}. Timescape cosmology compares clock calibrations in differently expanding regions of an inhomogeneous universe \cite{timescape}. SCFT-A instead asks how two readings along a single homogeneous worldline evolve together. In SCFT-A, the surfaces of fixed \(T\) carry the spatial geometry. The rate \(Q\) carries a conserved charge and couples to expansion through \(\B(Q)\Theta\). Spatial differences in that same rate give the acceleration of the clock congruence, \(A_\mu=-D_\mu\ln Q\). Thus the temporal variation, spatial gradient, and stress of one specified field enter three different calculations. A star in free fall follows the common metric. Its orbit depends on the metric obtained by solving the sourced constraints.
 
 A rescaling of the clock unit changes the numerical value of \(Q\). It leaves both of the following quantities invariant:
 \begin{equation}
@@ -100,7 +102,7 @@ A rescaling of the clock unit changes the numerical value of \(Q\). It leaves bo
 The original source-free endpoint has one-sided slope \((103/100)(11250/7519)=225/146\). The observed-epoch, matter-loaded solutions pose a different question. At \(z=1090\) the original primary fit gives \(0.0051189<\Delta_Q<0.0051190\). The sharper primary fit in Sec.~\ref{sec:activation} gives \(0.0000009922<\Delta_Q<0.0000009923\). These are computed rate differences relative to today's field-clock rate, conditional on the fitted parameters. The model that restores clustering permits less than one part per million of change in this rate between recombination and the present. Across the fixed-profile posterior the central 95 percent interval lies within 0.991 to 0.994 parts per million. Its clock still gravitates because its charge and kinetic response enter the gravitational field equations. Neither rate is directly measured by comparing two atomic clocks, both of which read metric proper time.
 
 \subsection{What the clock resolves in classical cosmology}
-In the earlier dual-time drafts \cite{earlydual}, I asked whether a universe governed by a Hamiltonian constraint could describe change relative to its own clock. An internal time can be introduced in other gravitational theories \cite{brownkuchar,isham}. In SCFT-A the relevant question is whether the field that already carries the cosmological charge can supply that time. On a regular homogeneous branch the answer follows from the action.
+Can a universe governed by a Hamiltonian constraint describe change relative to its own clock? An internal time can be introduced in other gravitational theories \cite{brownkuchar,isham}. In SCFT-A the relevant question is whether the field that already carries the cosmological charge can supply that time. On a regular homogeneous branch the answer follows from the action.
 
 Take a flat comoving cell of unit coordinate volume. The scale factor and field momenta are \(p_a=3\Mp^2a^2[-2H+\B(Q)]\) and \(P_T=\Mp^2a^3[\K_Q+3H\B_Q]=\Mp^2 C_T\). Uppercase \(P_T\) denotes momentum and lowercase \(p_T\) denotes pressure. The Jacobian of \((p_a/(3\Mp^2a^2),P_T/(\Mp^2a^3))\) with respect to \((H,Q)\) is \(-2\Xi\), where \(\Xi=\K_{QQ}+3H\B_{QQ}+3\B_Q^2/2\). For \(a>0\), \(Q>0\) and \(\Xi\ne0\) the Legendre map is locally invertible. The Hamiltonian constraint \({\cal C}=0\) has \(\partial {\cal C}/\partial P_T=Q>0\). It therefore fixes \(P_T=-H_{\rm rel}\) locally in terms of the remaining canonical variables. In the gauge in which the evolution parameter equals \(T\),
 \begin{equation}
@@ -116,9 +118,9 @@ There is an inhomogeneous classical observable as well. On a smooth interval wit
  \frac{\dd{\cal V}}{\dd T}=\int_{\Sigma_T}\frac{\Theta}{Q}\,\dd V_h .
  \label{eq:leafvolume}
 \end{equation}
-This describes change in a spatially coordinate-independent quantity in the inhomogeneous classical theory. It applies, for example, on a regular compact vacuum evolution of the type studied in the original paper. In the homogeneous limit its fractional rate is \(3H/Q\). One such observable does not supply a complete reduced Hamiltonian for all field modes.
+This describes change in a spatially coordinate-independent quantity in the inhomogeneous classical theory. It applies, for example, on a regular compact vacuum evolution with a smooth timelike clock. In the homogeneous limit its fractional rate is \(3H/Q\). One such observable does not supply a complete reduced Hamiltonian for all field modes.
 
-A Schr\"odinger equation in \(T\) would require a quantum operator for \(H_{\rm rel}\), a Hilbert space, a self-adjoint domain and consistent treatment of the inhomogeneous constraints. The Boltzmann hierarchy and Monte Carlo likelihood are classical calculations. There is also a direct check on the conjecture in the early drafts that unitarity selects a unique lapse--Hubble power law. A fixed self-adjoint operator generates unitary evolution for every smooth increasing time reparametrization, as the supplement shows explicitly. The action and its solutions supply the reciprocal relation tested here.
+A Schr\"odinger equation in \(T\) would require a quantum operator for \(H_{\rm rel}\), a Hilbert space, a self-adjoint domain and consistent treatment of the inhomogeneous constraints. The Boltzmann hierarchy and Monte Carlo likelihood are classical calculations. One can test whether unitarity selects a unique lapse--Hubble power law. A fixed self-adjoint operator generates unitary evolution for every smooth increasing time reparametrization, as the supplement shows explicitly. The action and its solutions supply the reciprocal relation tested here.
 
 \paragraph{Constraint count.} A covariant scalar with a timelike gradient selects physical leaves. Choosing those leaves as coordinate slices fixes time gauge. In that gauge \(Q=1/N\), and the Arnowitt--Deser--Misner lapse \(N\) can vary in space and time. Equation~\eqref{eq:action} contains spatial lapse gradients and has \(p_N=\partial L/\partial\dot N=0\). The preserved primary constraint gives a lapse equation. Together they are second class on components where the trace Legendre map and lapse Hessian are invertible with the stated boundary conditions. Six first-class spatial constraints then leave \((20-2\times6-2)/2=3\) gravitational configuration degrees of freedom, two tensors and one clock scalar. The \(-\eta_R\R^2\) term adds \(+8\eta_R p^4\) to the scalar restoring coefficient at physical wavenumber \(p\). It has no metric velocity on the slice and introduces no scalaron of four-dimensional \(R^2\) gravity. Preferred leaves and higher spatial derivatives also occur in Ho\v rava gravity \cite{horava,blas}. Power-counting renormalizability of this action requires a separate ultraviolet analysis.
 
@@ -369,7 +371,7 @@ Quantity & Original clock & Sharp clock & Matched \(\Lambda\)CDM\\\midrule
 \(r_d\) [Mpc] & 156.84\,[156.64,\,157.06] & 148.70\,[148.48,\,148.89] & 148.58\,[148.39,\,148.78]\\
 \bottomrule\end{tabular}\end{table}
 \begin{table}[H]\centering\small
-\caption{Historical summaries for the full extended chains, preserved in the previous article. Diagnostics cover sampled and displayed derived parameters, including the supernova magnitude. ESS is the effective sample size. Acceptance is the across-chain range after warm-up.}\label{tab:diag}
+\caption{Aggregate diagnostics for the full extended chains. Diagnostics cover sampled and displayed derived parameters, including the supernova magnitude. ESS is the effective sample size. Acceptance is the across-chain range after warm-up.}\label{tab:diag}
 \begin{tabular}{@{}lrrrrr@{}}\toprule
 Model & Draws/chain & Max \(\widehat R\) & Min bulk ESS & Min tail ESS & Acceptance\\\midrule
 Original clock & 368 & 1.00366 & 817.7 & 706.0 & 0.81--0.85\\
@@ -381,7 +383,7 @@ The first 16 proposals of every chain are discarded. Each extension retains its 
 \subsection{Extending the profile comparison}
 At the fixed seven coordinates of the sharp fit I evaluated 16 full primary likelihoods on the product of \(1/\lambda=1024,4096,16384,65536\) and \(s_N=300,1000,3000,10000\). At \(s_N=1000\) the nominal deviances are \(651.2805\ldots,\ 650.7128\ldots,\ 650.7349\ldots,\ 650.5836\ldots\). The matched reference gives \(650.6474\ldots\). The final subunit difference is too small to support a preference. The family contains an extended region of comparable fits; the high-redshift observable varies appreciably along it.
 
-The earlier release reported an integration over continuous profiles with two explicit log-uniform prior boxes. Its aggregate results survive. The underlying draws for that historical integration are unavailable. The broad box uses \(1\le1/\lambda\le65536,\ 10\le s_N\le10000\). The narrower, data-informed box uses \(1024\le1/\lambda\le65536,\ 300\le s_N\le10000\). Conditional on each independently drawn profile, seven coordinates are proposed from the same three-component multivariate Student mixture centered on the sharp, intermediate and original fitted regions. Mixture weights are \(0.75,0.15,0.10\). The released rectangular priors and the matched-GR reference normalization are shared. Every in-prior weight uses a direct CLASS likelihood. The full mixture density enters the importance denominator. The final estimator combines 96 draws from each profile-prior box using their equally weighted mixture density, with stratified Monte Carlo errors.
+A separate importance integral uses two log-uniform prior boxes. Only aggregate results are available for that integral. The broad box uses \(1\le1/\lambda\le65536,\ 10\le s_N\le10000\). The narrower, data-informed box uses \(1024\le1/\lambda\le65536,\ 300\le s_N\le10000\). Conditional on each independently drawn profile, seven coordinates are proposed from the same three-component multivariate Student mixture centered on the sharp, intermediate and original fitted regions. Mixture weights are \(0.75,0.15,0.10\). The released rectangular priors and the matched-GR reference normalization are shared. Every in-prior weight uses a direct CLASS likelihood. The full mixture density enters the importance denominator. The final estimator combines 96 draws from each profile-prior box using their equally weighted mixture density, with stratified Monte Carlo errors.
 \begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule Profile prior & Evaluations & $\log(Z_{\rm clock}/Z_{\rm GR})$ & MC error & Weight ESS\\\midrule
 Broad & 192 & -0.333 & 0.645 & 2.3\\
 Sharp & 192 & 0.201 & 0.117 & 45.1\\
@@ -603,6 +605,13 @@ This is the speed of the preferred congruence relative to static observers. In a
 
 A complementary sourced limit permits a direct exterior condition. On the loaded solution at \(a=1\), initialize a smooth, compensated, radial baryon contrast of central amplitude \(10^{-4}\) and comoving scale \(15\) kpc. I superpose constrained scalar modes with a smooth compact radial Fourier weight supported on \(1/2<kR<3/2\); Appendix~\ref{app:packet} gives the data. Regularity at the center and decay towards FLRW follow from the Fourier kernel. Over \(0\le\ln a\le10^{-4}\) the sampled spatial supremum bound for the linear clock acceleration is below \(2.3\times10^{-11}a_0\). This solution remains in the exterior chart and in the linear acceleration tip. It supplies a cosmologically embedded small source. It does not produce the nonlinear plateau field of the observed galaxies. Establishing that connection would require evolving or matching the nonlinear clock and shift together with the baryons.
 
+\paragraph{Which data set the acceleration scale?} On FLRW the acceleration vanishes. At quadratic order in perturbations,
+\begin{equation}
+ a_0^2J_\sigma(A^2/a_0^2)=J_\sigma'(0)A^2+O((A^2)^2/a_0^2),\qquad J_\sigma(0)=0 .
+ \label{gc:blind}
+\end{equation}
+The derivative is fixed independently of \(a_0\). Neither the background nor its linear perturbations determine the galactic acceleration scale in this action. Postulating \(a_0=cH_d\) therefore imposes an extra constraint with observational consequences.
+
 \subsection{A universal acceleration scale and a galaxy test}\label{sec:galtest}
 A change of the acceleration scale has a precise limitation. On a homogeneous flat background \(A_\mu=0\), and for the regulated, differentiable \(\JS\) with \(\JS(0)=0\),
 \[
@@ -616,7 +625,7 @@ The full SPARC catalogue permits a test across a population. I retain catalogue 
 
 For a finite-radius comparison I use the last measured point of each rotation curve and fit a Kuzmin scale length solely to the tabulated Newtonian baryon force as in Eq.~\eqref{eq:disk}. I include the available bulge term at the stated stellar mass-to-light ratio. This gives the same baryon template to both gravity calculations. The clock uses its KiDS calibration and the exact isolated Kuzmin force law. The GR forecast adds an uncontracted Navarro--Frenk--White halo to the baryon force. Its \(M_{200}\) solves the published \(z=0\) Moster stellar-to-halo relation at the measured luminosity. Its concentration is obtained from the Dutton--Macci\`o Planck \(c_{200}\) relation \cite{moster,dutton}. \(R_{200}\) encloses 200 times critical density, and the dark mass inside it is \((1-\Omega_b/\Omega_m)M_{200}\). This uses the median relations with no per-galaxy halo tuning. The two relations are external empirical calibrations from different cosmologies. Halo response, intrinsic population scatter, environmental fields and structural uncertainties can affect the comparison.
 
-For the 120 galaxies, adopting the lens-calibrated scale changes the RMS log residual in the flat-speed scaling from \(0.14784\ldots\) to \(0.06035\ldots\) dex. For the finite-radius test in Fig.~\ref{fig:outer}, the RMS of \(\log_{10}(V_{\rm pred}/V_{\rm obs})\) is \(0.05919\ldots\) dex for the clock and \(0.08892\ldots\) dex for the halo prescription. A paired, 10000-resample galaxy bootstrap puts the central 95 percent interval of the RMS advantage between \(0.0162\ldots\) and \(0.0429\ldots\) dex with catalogue choices fixed. The RMS ordering holds at stellar mass-to-light ratios 0.4, 0.5 and 0.6 and concentration offsets of \(-0.11,0,+0.11\) dex. Restricting to the 36 galaxies for which the fitted Kuzmin baryonic Newtonian velocity differs from the catalogue decomposition by at most 10 percent in relative Euclidean norm gives \(0.05410\ldots\) versus \(0.06914\ldots\) dex. The corresponding paired interval includes zero. Excluding DDO 154 and NGC 2403, the two galaxies inspected in the preceding revision, gives \(0.05932\ldots\) versus \(0.08903\ldots\) dex for the other 118. The full-sample improvement is a conditional point-forecast comparison. To test the effect of giving each model one adjustable galaxy parameter, I assigned galaxies by a hash of their names to five equal folds. Four folds set one universal offset in \(\log_{10}a_0\) for SCFT or \(\log_{10}c_{200}\) for the halo, constrained to \([-0.5,0.5]\) dex. The fifth fold supplies the velocities to score. Pooling the predictions gives \(0.05901\ldots\) and \(0.08917\ldots\) dex. Giving the halo the catalogue baryon force directly also gives \(0.08615\ldots\) dex at its external normalization and \(0.08520\ldots\) dex with cross-calibration. The common baryon approximation, halo response, and fixed stellar masses limit the interpretation.
+For the 120 galaxies, adopting the lens-calibrated scale changes the RMS log residual in the flat-speed scaling from \(0.14784\ldots\) to \(0.06035\ldots\) dex. For the finite-radius test in Fig.~\ref{fig:outer}, the RMS of \(\log_{10}(V_{\rm pred}/V_{\rm obs})\) is \(0.05919\ldots\) dex for the clock and \(0.08892\ldots\) dex for the halo prescription. A paired, 10000-resample galaxy bootstrap puts the central 95 percent interval of the RMS advantage between \(0.0162\ldots\) and \(0.0429\ldots\) dex with catalogue choices fixed. The RMS ordering holds at stellar mass-to-light ratios 0.4, 0.5 and 0.6 and concentration offsets of \(-0.11,0,+0.11\) dex. Restricting to the 36 galaxies for which the fitted Kuzmin baryonic Newtonian velocity differs from the catalogue decomposition by at most 10 percent in relative Euclidean norm gives \(0.05410\ldots\) versus \(0.06914\ldots\) dex. The corresponding paired interval includes zero. Excluding DDO 154 and NGC 2403, the two galaxies used for the worked disk examples, gives \(0.05932\ldots\) versus \(0.08903\ldots\) dex for the other 118. The full-sample improvement is a conditional point-forecast comparison. To test the effect of giving each model one adjustable galaxy parameter, I assigned galaxies by a hash of their names to five equal folds. Four folds set one universal offset in \(\log_{10}a_0\) for SCFT or \(\log_{10}c_{200}\) for the halo, constrained to \([-0.5,0.5]\) dex. The fifth fold supplies the velocities to score. Pooling the predictions gives \(0.05901\ldots\) and \(0.08917\ldots\) dex. Giving the halo the catalogue baryon force directly also gives \(0.08615\ldots\) dex at its external normalization and \(0.08520\ldots\) dex with cross-calibration. The common baryon approximation, halo response, and fixed stellar masses limit the interpretation.
 The isolated law also admits a direct modified-gravity comparison. With the same no-slip lensing prescription, KiDS calibration and baryon templates, the simple AQUAL interpolation \(\mu=s/(1+s)\) gives an outer-speed RMS of \(0.059191\ldots\) dex. The largest fractional speed difference from the sharp clock is below \(4\times10^{-7}\). Its equivalence to this accuracy follows from the \(s_N\to\infty\) limit of the clock force law. The alternative interpolation \(\mu=s/\sqrt{1+s^2}\) gives \(0.05999\ldots\) dex and a KiDS score of \(21.039\ldots\) after its own one-scale calibration. The galaxy comparison tests the stationary force law shared with AQUAL \cite{aqual}. It cannot on its own identify the covariant clock dynamics.
 
 \begin{figure}[htbp]\centering\gfx{.94}{outer_speeds}
@@ -624,7 +633,7 @@ The isolated law also admits a direct modified-gravity comparison. With the same
 \end{figure}
 
 \subsection{From spatial clock rates to motion and redshift}
-Consider two static observers at different radii in the rest frame of a static axisymmetric galaxy. The early drafts asked whether spatial differences in the ticking rate explain gravitational acceleration \cite{earlydual}. In the single-metric theory a free body has zero covariant four-acceleration. A body released from rest has an initial acceleration relative to the supported static observers given by \(-c^2 D^i\ln N=+c^2D^i\ln Q\). This uses a zero shift and a clock \(T\) homogeneous on the static coordinate slices. The observers' own proper acceleration has the opposite sign. A freely moving body can also have nonzero initial velocity in a spatially uniform clock field. In an exactly homogeneous expanding universe the spatial geodesic momentum \(ma\gamma\boldsymbol v\) is conserved. These equations describe changes of velocity and the expansion of separations for specified initial data.
+Consider two static observers at different radii in the rest frame of a static axisymmetric galaxy. The spatial gradient of the clock rate determines the proper acceleration of the supported observers. In the single-metric theory a free body has zero covariant four-acceleration. A body released from rest has an initial acceleration relative to the supported static observers given by \(-c^2 D^i\ln N=+c^2D^i\ln Q\). This uses a zero shift and a clock \(T\) homogeneous on the static coordinate slices. The observers' own proper acceleration has the opposite sign. A freely moving body can also have nonzero initial velocity in a spatially uniform clock field. In an exactly homogeneous expanding universe the spatial geodesic momentum \(ma\gamma\boldsymbol v\) is conserved. These equations describe changes of velocity and the expansion of separations for specified initial data.
 
 For an equatorial circular timelike geodesic let \(R=\sqrt{g_{\varphi\varphi}}\) be circumferential radius and let \(v_c\) be the speed a local static observer measures. The radial geodesic equation and gravitational frequency shift between static endpoints give the exact identity
 \begin{equation}
@@ -675,6 +684,106 @@ The clock improves the full-curve mean squared error in 22 of the 29 individual 
 \paragraph{Which lensing bins disagree?}
 The original-profile minimum of \(27.65565473\ldots\) in Section~\ref{sec:gal} and the sharp-profile minimum refer to different calibrations. Direct integration at \(s_N=1000\) gives \(\chi^2=27.7590899970\ldots\) for six nominal degrees of freedom. The Gaussian upper-tail reference probability is \(0.0001043029\ldots\). For residual \(r=\mathrm{prediction}-\mathrm{data}\) and precision matrix \(P=C^{-1}\), the signed conditional residual with the fitted scale held fixed is \(t_i=(Pr)_i/\sqrt{P_{ii}}\). Completing the square in the Gaussian deviance shows that deleting bin \(i\) reduces it by \(t_i^2\) before refitting. The smallest retained \(g_{\rm bar}\), \(1.2982\times10^{-13}\,\acc\), has \(t=-3.01119\ldots\). The largest, \(3.9169\times10^{-12}\,\acc\), has \(t=+3.69703\ldots\). Fitting the other six bins first gives signed conditional residuals \(-3.47857\ldots\) and \(+4.33485\ldots\) at the omitted endpoints, using the observational conditional variance with that training estimate fixed. The opposite signs locate a shape error left by the one-scale calibration. The deletion scores are correlated.
 
+\section{Rotation and light deflection in an isolated disk}\label{gc:isolated}
+In Section~\ref{sec:gal}, Eq.~\eqref{eq:aqual} uses the reference value \(s_N=10\). For the matched-rotation and calibration tests below I use the sharp-profile value \(s_N=1000\). Write the weak metric as \(g_{00}=-(1+2\Phi/c^2)\), \(g_{ij}=(1-2\Psi/c^2)\delta_{ij}\). On the local plateau \(|Q-1|\le 1/1000\), the kinetic and braiding terms vanish. In a stationary patch with trivial harmonic slip and bulk length scales large compared with the derivative regulators, the leading equations are
+\begin{equation}
+ \Psi=\Phi,\qquad \nabla\!\cdot[\mu(|\nabla\Phi|/a_0)\nabla\Phi]=4\pi G_N\rho_b,\qquad
+ \mu(x)=1-\frac1{(1+x)(1+x^2/s_N^2)} . \label{gc:aqual}
+\end{equation}
+Below \(x=2\sigma\) the smooth tip in Appendix~\ref{gc:functions} applies. This is an aquadratic Lagrangian (AQUAL) equation \cite{aqual}. Its thin sheet is an idealization. The bulk derivative estimate does not control a discontinuous sheet in the full higher-spatial-derivative action.
+
+\subsection{A cold disk in a fixed weak metric}
+Consider a Kuzmin disk with baryonic mass \(M\) and length \(b>0\). Define \(s=[R^2+(b+|z|)^2]^{1/2}\), \(s_0=(R^2+b^2)^{1/2}\). In each half-space the level sets are spheres centered on the continuation of the symmetry axis. The flux and jump condition give the known solution \cite{kuzmin}
+\begin{equation}
+ \Phi=\varphi(s),\quad g(s)=\varphi'(s)>0,\quad g\mu(g/a_0)=G_NM/s^2,\quad
+ \Sigma_b={Mb\over2\pi s_0^3},\quad V^2(R)={R^2\over s_0}g(s_0). \label{gc:disk}
+\end{equation}
+The radial force balances \(V^2/R\) at every radius. The two vertical limits of the field have opposite signs, giving zero mean vertical self-force on the sheet. An azimuthal cold stream with this surface density and velocity obeys the stationary continuity and surface Euler equations in the symmetric thin-disk prescription.
+
+For a circular orbit let \(\Omega=V/R\) and \(L_\mu=\dd\ln\mu/\dd\ln g\). Logarithmic differentiation of Eq.~\eqref{gc:disk} gives \(\dd\ln g/\dd\ln s=-2/(1+L_\mu)\). The frequency of small radial oscillations at fixed angular momentum follows from \(\kappa_{\rm epi}^2=R\,\dd\Omega^2/\dd R+4\Omega^2\):
+\begin{equation}
+ \frac{\kappa_{\rm epi}^2}{\Omega^2}=4-\left(1+\frac{2}{1+L_\mu}\right)\frac{R^2}{R^2+b^2}>1
+ \quad (L_\mu\ge0).
+ \label{gc:epi}
+\end{equation}
+The upper-side vertical force points toward the disk with magnitude \(bg(s_0)/s_0\). For DDO 154 and NGC 2403, an equatorial test orbit started at \(1.01b\) with the circular angular momentum at \(b\) stays in \(0.99014<R/b\le1.01\) for ten fiducial circular periods. Energy drift in units of \(V(b)^2\) is below \(10^{-14}\). This establishes radial confinement in a fixed potential. Collective disk modes, a finite-thickness live galaxy, and evolution on the expanding clock require additional equations.
+
+\subsection{An integral test at identical rotation speed}
+The comparison in general relativity uses the very same Newtonian baryonic disk. Give it a spherical halo with circular-speed contribution \(W(r)=V^2(r)-V_b^2(r)\), where \(V_b^2=G_NMr^2/(r^2+b^2)^{3/2}\). It then has exactly the model's circular speed at every radius used in the comparison. In the untruncated disk solution the required enclosed halo mass is
+\begin{equation}
+ M_h(r)=r W(r)/G_N=M\left(\frac{r}{\sqrt{r^2+b^2}}\right)^3
+             [1/\mu-1].
+\end{equation}
+Both nonnegative factors are nondecreasing in \(r\) for the force law used at these radii. This gives the spherical control a physically nonnegative source and the freedom to match the motion exactly.
+
+\begin{proposition}[Face-on deflection at fixed rotation]\label{gc:positive}
+Take a weak isolated no-slip metric with the displaced spherical potential in Eq.~\eqref{gc:disk}. Use the same baryonic disk and the same circular-speed function in the spherical comparison, with a common convergent nonnegative extension of \(W\). At projected impact radius \(R>0\) the physical deflections obey
+\begin{align}
+ \hat\alpha_d(R)&={4R\over c^2}\int_R^\infty
+           {V^2(r)\,\dd r\over r\sqrt{r^2-R^2+b^2}},\label{gc:trans}\\
+ \hat\alpha_h(R)-\hat\alpha_d(R)&={4R\over c^2}\int_R^\infty
+ {W(r)\over r}\left[\frac1{\sqrt{r^2-R^2}}-
+                     \frac1{\sqrt{r^2-R^2+b^2}}\right]\dd r . \label{gc:gap}
+\end{align}
+The second quantity is strictly positive if \(W>0\) on a set of positive measure above \(R\). Cutting its integral off at a measured outer radius gives a lower bound conditional on the stated extension.
+\end{proposition}
+\begin{proof}
+For a face-on ray the geodesic deflection is \(2\int\partial_R\Phi\,\dd z/c^2\). Reflect about the disk and set \(u=b+z\) on the upper half. The integral becomes \(4R\int_b^\infty g(\sqrt{R^2+u^2})\,\dd u/[c^2\sqrt{R^2+u^2}]\). Set \(r^2=R^2+u^2-b^2\) and use Eq.~\eqref{gc:disk} to obtain Eq.~\eqref{gc:trans}. For a spherical excess use \(r^2=R^2+z^2\) instead. Subtract the identical baryonic contributions. The difference of the remaining kernels in Eq.~\eqref{gc:gap} is positive and integrable at the lower endpoint. Any nonnegative tail adds to the integral.
+\end{proof}
+The checks \(b=0\) and \(W=0\) give zero difference. For \(W=V_0^2r^2/(r^2+b^2)\), at \(R=b\), Eq.~\eqref{gc:gap} gives exactly \(\pi(\sqrt{2}-1)V_0^2/c^2\). Independent line-of-sight and rotation-kernel quadratures agree to better than \(10^{-13}\) in the example rays. Related edge-on comparisons at identical equatorial rotation are known in relativistic MOND \cite{zhao}. The face-on positive kernel gives a finite-radius test for a specified disk model.
+
+\begin{figure}[!htbp]\centering\includegraphics[width=.93\linewidth]{figures/Matched_Disks.pdf}
+\caption{Measured equatorial rotation speeds and two potentials sharing the same model rotation curve (top). Their face-on analogues bend light differently (bottom). The spherical excess is rotation-matched out to the last data point, then continued at constant enclosed mass. No lensing measurements of these two galaxies enter the figure.}\label{gc:figdisk}
+\end{figure}
+For finite forecasts I continue \(W\) above \(r_t\) as \(r_tW(r_t)/r\) for both potentials and keep the analytic baryonic disk. This specifies a finite-mass continuation beyond the measured disk. The isolated clock equation is imposed on the measured region. With \(r_t=R_{\rm last}\), 131 of 149 baryon templates contain both \(b\) and \(2b\) inside the sampled range. At \(R=b\) the median fractional face-on deficit \((\hat\alpha_h-\hat\alpha_d)/\hat\alpha_h\) is \(0.2468758204\ldots\). For DDO 154 the disk and control yield \(17.266627\ldots\) and \(25.112401\ldots\) milliarcseconds (mas). For NGC 2403 they yield \(118.527328\ldots\) and \(147.937020\ldots\) mas. The portions of the differences from radii below \(R_{\rm last}\) exceed \(7.720079\) and \(29.385003\) mas, respectively. The bound uses a smooth fitted rotation law and a sign assumption outside the sampled region. Each ray traverses the entire lens.
+
+Lensing observations usually constrain shear. With \(D_{\rm eff}=D_lD_{ls}/D_s\), a circular lens obeys
+\begin{equation}
+ b\left[{\hat\alpha(R_1)\over R_1}-{\hat\alpha(R_2)\over R_2}\right]
+ ={2b\over D_{\rm eff}}\int_{R_1}^{R_2}\gamma_t(R)\,\dd\ln R .
+\end{equation}
+Inclination offers another test. Orient sky axis \(X\) along the apparent major axis. At position angle \(45^\circ\) and projected radius \(b\), define \({\cal X}=b\gamma_\times^{\rm excess}/D_{\rm eff}
+=-b\,\boldsymbol e_R^{\mathsf T}(\nabla_\perp\hat{\boldsymbol\alpha}_{\rm excess})\boldsymbol e_\phi\), with counterclockwise tangent \(\boldsymbol e_\phi\). Subtracting the common baryonic deflection makes \({\cal X}=0\) for the spherical excess even at nonzero inclination. At the measured NGC 2403 inclination of \(63^\circ\), the clock gives \(-2.690491\ldots\) and \(-2.696848\ldots\) mas for \(r_t=R_{\rm last},\,2R_{\rm last}\). For DDO 154 at \(64^\circ\) the sign changes under this same outer-radius check. The former is a conditional target for direction-dependent shear. Inclination, baryon subtraction, halo shape, source redshifts and the conversion from reduced shear would enter a measurement.
+
+\subsection{A degeneracy with a flattened gravitating source}
+Put \(f(s)=g(s)-G_NM/s^2\). Applying the Poisson equation in each half-space and then taking the vertical jump gives an effective excess density
+\begin{equation}
+ \rho_{\rm eq}(s)={1\over4\pi G_N s^2}{\dd\over\dd s}[s^2 f(s)],\qquad
+ \Sigma_{\rm eq}(R)={b f(s_0)\over2\pi G_Ns_0}. \label{gc:equiv}
+\end{equation}
+Both contributions are nonnegative for the untruncated monotone force law because \(s^2f=G_NM(1/\mu-1)\) increases outward. The extra sheet and bulk component generate the same weak potential, and a no-slip metric built from it gives identical orbits and lensing. This is the effective disk-plus-halo structure familiar from MOND \cite{phantom}. Equation~\eqref{gc:equiv} makes no assumption about the formation history or a collisionless distribution function. It shows precisely why even a confirmed spherical-halo deficit cannot establish the nonexistence of dark matter.
+
+\section{Measuring the acceleration with stars and with light}\label{gc:calib}
+I use the SPARC rotation curves and baryonic decompositions \cite{sparc} and the isolated-lens KiDS-1000 stack with its published covariance \cite{kids}. The SPARC cut retains quality flags 1 or 2 and catalogue inclination above \(30^\circ\). It gives 149 galaxies with 3,137 measured radii. Among them 120 have a positive reported flat speed and uncertainty. I use all measured radii of each of those 120 to choose \(a_0\) and evaluate the other 29 separately. This catalogue-defined split favors objects with identifiable flat velocities. It is a retrospective comparison.
+
+Set \(M=\Upsilon_{3.6} L_{3.6}+1.33M_{\rm HI}\). At each trial \(\Upsilon_{3.6}\) obtain \(b\) only from the gas, disk and bulge contributions by minimizing squared residuals in Newtonian baryonic \(V^2\). Retain signed \(V_i|V_i|\) for tabulated component velocities. Use the model speed of Eq.~\eqref{gc:disk} to minimize the equal-galaxy mean
+\begin{equation}
+ E^2(a_0)=\frac1{120}\sum_{j=1}^{120}\frac1{n_j}\sum_{i=1}^{n_j}
+                  \big[\log_{10}(V_{ji}(a_0)/V^{\rm obs}_{ji})\big]^2 .
+\end{equation}
+This loss prevents a single densely sampled disk from determining the acceleration. It is a descriptive loss in dex, distinct from a likelihood with correlated distance and inclination errors.
+
+For the lens measurement use seven bins with \(g_{\rm bar}\ge10^{-13}\ {\rm m\,s^{-2}}\) and the survey's multiplicative response. The observable is \(4G_N\Delta\Sigma\) for the projected spherical point-baryon estimator. For a radial field \(g(r)\), differentiating the line-of-sight deflection gives \(4G_N\Delta\Sigma=(2/\pi)\int_0^\infty[R^2/r^2](g/r-g')\,\dd z\), \(r^2=R^2+z^2\). The implementation includes the smooth low-acceleration tip. The covariance enters \(\chi^2=(m-y)^{\mathsf T}C^{-1}(m-y)\). This projection models the released stack. The resolved-disk tests in Proposition~\ref{gc:positive} use the nonspherical potential of each template.
+
+\begin{table}[htbp]\centering\small
+\caption{Transfer of a global SPARC acceleration to KiDS. The acceleration column is in \(10^{-10}\ {\rm m\,s^{-2}}\), both speed errors are equal-galaxy RMS log errors in dex, and the last column uses all seven lens bins. The rotation fits use no KiDS bin to choose the scale.}\label{gc:cal}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Scale source & \(\Upsilon_{3.6}\) & \(a_0\) & 120 galaxies & 29 galaxies & \(\chi^2_{\rm KiDS}\)\\\midrule
+Rotation & 0.4 & 2.084419 & 0.112423 & 0.161708 & 42.655217\\
+Rotation & 0.5 & 1.601393 & 0.106205 & 0.157763 & 27.762599\\
+Rotation & 0.6 & 1.279701 & 0.102852 & 0.155441 & 36.810494\\
+Lensing & 0.5 & 1.608224 & 0.106206 & 0.157895 & 27.759089\\
+\(cH_d\) & 0.5 & 5.516063 & 0.152624 & 0.226951 & 592.238833\\\bottomrule
+\end{tabular}
+\end{table}
+
+The rotation-only scale at \(\Upsilon_{3.6}=0.5\) differs from the lens optimum by \(0.424707\ldots\%\), using the lens optimum as denominator. Omitting each training galaxy in turn gives \(1.57008<a_0/10^{-10}<1.63881\) in SI units. That span measures sensitivity to individual galaxies. The much broader changes in Table~\ref{gc:cal} show the importance of the stellar mass scale. The lens optimum gives \(\chi^2=27.7590899970\ldots\) for six nominal degrees of freedom, an upper-tail probability \(0.0001043029\ldots\) under the stated Gaussian model. The two conditional residuals at opposite ends of the lens sample have opposite signs and absolute values above three (Fig.~\ref{gc:figcal}). A shared normalization leaves a measurable shape problem.
+
+\begin{figure}[!htbp]\centering\includegraphics[width=.95\linewidth]{figures/Calibration.pdf}
+\caption{Left, measured KiDS lensing acceleration with marginal errors from the covariance diagonal. The rotation and lensing calibrations nearly overlap at the stated stellar mass normalization. Right, conditional residual \((C^{-1}r)_i/\sqrt{(C^{-1})_{ii}}\) at fixed scale, \(r=m-y\). These residuals are correlated. Their trend persists at the lensing optimum.}\label{gc:figcal}
+\end{figure}
+The comparison of whole curves in Section~\ref{sec:curvetest} uses the lens-calibrated scale. Here the direction of transfer is reversed. The 120 rotation curves alone specify the input to the seven-bin lensing test. Equation~\eqref{gc:blind} explains why the galaxy scale can change without affecting the homogeneous or linear cosmological fits. The row labeled \(cH_d\) uses the sharp primary-fit value of \(H_d\).
+
 \section{Matching a galaxy to the measured cosmological clock}\label{sec:newmatch}
 The action admits nontrivial instantaneous data on its cosmological branch. At the fitted epoch set $Q=\bar Q$, $K_{ij}=H_0h_{ij}$ and all visible matter momenta to zero on one slice. Let $h_{ij}=\psi^4\delta_{ij}$ be a smooth, curved spherical spatial metric. The full momentum constraint holds. Subtracting the homogeneous lapse constraint gives the physical baryon mass density
 \begin{equation}
@@ -689,6 +798,18 @@ Putting the galaxy on the low-$Q$ plateau poses a different problem. Let $u_i,v_
  T(C_1)-T(C_0)>T_b(u_1)-T_b(v_0)\quad (u_1>v_0).
 \]
 The regular center reads $dT_c/d\sigma_c=Q_c$. The fitted cosmological current excludes a crossing of $Q=83/80$ throughout $0\le z\le1$. If $Q_c\le1.001$, the central proper-time to radar-time ratio is at most $1.001$, and the boundary carries the fitted clock, the mean of the endpoint radar distances exceeds $35499cL/2075000$. One Gyr requires more than $5.245321\,$Mpc. The last measured orbit timescales of DDO 154 and NGC 2403 require more than $4.192845$ and $5.018988\,$Mpc. These are optical distances. An areal matching radius requires the interior metric. The constructed initial data have $Q=\bar Q$ throughout and evade this plateau condition.
+
+\subsection{An orbital period and the boundary clock}\label{gc:lifetime}
+The two-way bound of Appendix~\ref{app:newcausal} also applies at the center of a smooth axisymmetric disk with reflection symmetry across its equatorial plane. Rotations eliminate the components of the scalar gradient in that plane at the center. Reflection eliminates the axial component, so the symmetry-fixed central observer measures $dT/d\sigma=Q$. For a general timelike trajectory the measured rate is $Q\gamma$, with $\gamma=-u\cdot w$. Write $\bar D$ for the mean of the two endpoint radar distances and $L$ for their midpoint time separation. If $\Delta\sigma/L\le A$ and the boundary carries a rate of at least $q_b=83/80$ during the positive wait, Eq.~\eqref{new:causalexact} requires
+\begin{equation}
+ \frac{1}{\Delta\sigma}\int Q\gamma\,\dd\sigma > q_{\rm req}=\frac{q_b}{A}\left(1-\frac{2\bar D}{cL}\right).\label{gc:budget}
+\end{equation}
+For $A=1001/1000$ and a center persistently at $Q\le1001/1000$, the minimum mean radar distance is $35499cL/2075000$. Overlapping signal intervals already satisfy $\bar D\ge cL/2$. The reference outer periods $2\pi R_{\rm last}/V_{\rm last}$ are $0.7993495900\ldots$ Gyr for DDO 154 and $0.9568505199\ldots$ Gyr for NGC 2403. Figure~\ref{gc:figorbits} places their time budgets alongside the isolated stationary orbits.
+
+\begin{figure}[!htbp]\centering\includegraphics[width=.95\linewidth]{figures/Clock_Orbits.pdf}
+\caption{Left, the first five of ten integrated circular periods for two test orbits in their stationary isolated disk potentials. Right, the lower bound for a symmetry-fixed low-rate center and the fitted exterior, with \(\Delta\sigma/L\le1.001\). Points mark the DDO 154 and NGC 2403 outer periods. The area below the line is excluded under these hypotheses.}\label{gc:figorbits}
+\end{figure}
+Away from a symmetry-fixed center, tilt is possible. For illustration impose \(\overline D\le100\) kpc as a boundary condition. If \(Q\le q_a=1001/1000\) persists along the trajectory, \(\sup\gamma>q_{\rm req}/q_a\). The corresponding relative speeds exceed \(0.25639c\) and \(0.25688c\) for the two outer periods. A central trajectory with \(\gamma=1\) could instead visit larger \(Q\). If \(Q\le q_H=1.04\) throughout, the fraction of proper time at \(Q\le q_a\) is below \((q_H-q_{\rm req})/(q_H-q_a)\), less than \(0.11237\) and \(0.10880\), respectively. The 100 kpc optical distance and upper clock bound are illustrative assumptions. The timing result allows a high-rate central galaxy or a tilted, nonsymmetric configuration satisfying the complete dynamics.
 
 A tilted shell can maintain low $Q$ kinematically. Every continuous connection must nevertheless cross $Q_*=163/160$. Completing the square in the full lapse constraint gives
 \[
@@ -802,6 +923,10 @@ The resolved SPARC comparison gives the clearest measured advantage. At fixed ba
 
 The full constraints permit local rotation inside the fitted cosmology. Exact homogeneous exterior matching fixes the net angular-momentum budget, and the same rotating initial data determine an odd optical tidal field. A dynamical explanation of an observed galaxy would require that the matter remain bound over its orbital time and that its metric predict both the measured rotation and the accumulated light deflection. Neither follows from the initial constraints. At the quantum level, the finite-counterterm test in Eq.~\eqref{eq:finitecounter} identifies a sign condition for the flat plateau that the two evaluated loop graphs alone cannot enforce. These are independent tests of the proposed clock beyond its agreement with the linear cosmological data.
 
+At fixed equatorial rotation, Eq.~\eqref{gc:gap} makes a signed prediction for face-on lensing relative to a spherical halo. Equation~\eqref{gc:equiv} gives a flattened source that reproduces the same isolated metric. At a regular symmetry-fixed center the orbital-time bound constrains any embedding that retains the low clock rate appropriate to the stationary disk.
+
+A joint observational test would measure rotation and lensing in the same galaxy population. Fix \(a_0\) with training rotations, fix the mass-to-light calibration independently, and record the predicted sky-angle dependence of the shear before inspecting those data. Compare the absolute stacked fit as well as its advantage over rotation-matched spherical halos, physically populated flattened halos, and relativistic modified-gravity controls. A viable common-field model must also predict cluster mass maps such as the Bullet Cluster and cosmological structure growth. The open dynamical question is whether a finite-thickness rotating galaxy remains bound for a full outer period in the fitted cosmology and predicts that shear through the evolving metric.
+
 \section*{Declarations}\label{sec:dec}
 \subsection*{Ethical approval}
 Not applicable. This work contains theoretical calculations and analyses of public astronomical measurements.
@@ -813,12 +938,10 @@ Not applicable. No individual participant data are reported.
 No funding was received for this work.
 \subsection*{Author contributions}
 Mauro Alfonso Montenegro formulated Space Clock Field Theory and specified the physical questions addressed in this study.
-\subsection*{Computational assistance}
-OpenAI ChatGPT with Codex assisted in drafting the revision, implementing numerical analyses, and preparing figures. The equations, code, inputs and numerical checks used for the revised results are provided with the manuscript.
 \subsection*{Data and code availability}
-The accompanying research package includes the full author-supplied recovery archive, its earlier Boltzmann release, both proof supplements, the observational tables and covariances, the CLASS source and patch, and the new numerical calculations. The new files include the 149 galaxy-level rows and all 3137 measured radial points with model predictions, KiDS deletion tests, primary spectra and velocity transfers for the continuous-profile draws, individual fixed-profile forecasts, independent DBI checks, rotating-core and optical data, and finite-shell integrals. Machine-readable tables retain the stored floating-point values. The scripts regenerate the figures and numerical tables from the included inputs. The earlier public repository is cited for the preceding releases \cite{newarchive}. This revision is supplied with its own archive.
+The research repository contains the observational tables and covariances, CLASS source and patch, analysis scripts, mathematical supplements, and machine-readable predictions. It includes 3,137 measured radii in 149 galaxies, the seven-bin KiDS covariance, fitted rotation curves, shear projections, orbital integrations and clock-boundary calculations. The raw-file index records the size and SHA-256 digest of each archived solver product. The code for the isolated disk and its lens is in \texttt{gravitational-clock/analysis}. The combined research download includes the data needed to run both analyses. \url{https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages}
 
-The historical recovery was incomplete. The later extended-chain states, all proposal-by-proposal likelihoods, original continuous-profile importance draws and the original raw time histories are unavailable as complete historical records. Preserved chain prefixes, reconstructed candidate coordinates and published aggregate summaries have different provenance. The replacement fixed-profile forecast table in Section~\ref{sec:newforecast} uses 128 newly evaluated positions from surviving chain prefixes. The archive also identifies which of the earlier 128 selected positions could be reevaluated. Newly generated trajectories and samples are identified separately from recovered records. The full solver outputs used in the new final primary scores, velocity forecasts and time-history checks are included. The README records which optimization intermediates are summarized, and the checksum inventories identify all included files.
+The extended chains are available as prefixes and aggregate diagnostics. Complete proposal-by-proposal likelihoods, the individual draws of the two-box importance integral, and some time histories are unavailable. Of 128 selected auxiliary chain states, 40 have identifiable coordinates and 88 lack individual coordinates. Section~\ref{sec:newforecast} uses a separate set of 128 evaluations drawn from the retained prefixes. The data inventory distinguishes direct solver outputs, reconstructed parameter coordinates and numerical summaries. The unavailable coordinates do not enter the disk-deflection integral, the two acceleration calibrations, or the orbital-time bounds.
 
 \appendix
 \section{Equations and checks for the transfer calculation}\label{app:modes}
@@ -1064,6 +1187,46 @@ It vanishes beyond $3b/4$. On the support, the normalized ramp has first and sec
 
 The core cutoff in isotropic radius is 1.48 kpc for DDO 154 and 5.2175 kpc for NGC 2403. The corresponding areal radii are $\psi^2 b/4$. Center density ratios are $253190.33\ldots$ and $136645.39\ldots$. The integral weights $\alpha$ are between 0.08875 and 0.08876. A five-point derivative of the constructed extrinsic curvature gives a normalized momentum residual below $1.3\times10^{-10}$ at all tested interior transition points; the integral identity proves the continuum result. These data specify a regular overdensity instantaneously decoupled from the expansion, without placing the clock on its isolated MOND plateau. Initial rest alone does not imply a bound or rotating future solution.
 
+\section{Specification of the clock profiles}\label{gc:functions}
+Define a smooth step \(S(t)=C_1(t)\), with \(C_\lambda(t)=[1+\exp(\lambda/t-1/(1-t))]^{-1}\) on \(0<t<1\), extended by 0 and 1 outside. Let \(b_0(t)=\exp[-1/(t(1-t))]\) there and zero otherwise. Choose
+\[
+ \begin{gathered}
+ Q_d=103/100,\quad b_d/H_d=80/103,\quad\kappa_d/H_d^2=-640/10609,\\
+ \kappa_m/H_d^2=10^{30},\quad\delta=10^{-140},\quad\sigma=10^{-6}.
+ \end{gathered}
+\]
+For \(1.01\le Q\le Q_R=1.93\), set \(Q_p=83/80,\ \xi=(Q-1)/(3/100)\), and
+\begin{align}
+ W_c&=S(4\xi-2)\big[1-C_\lambda((Q-Q_p)/(Q_R-Q_p))\big],\\
+ K_D&=\kappa_m[1-\sqrt{1-(Q-1)^2}],\quad
+ K_d=-3H_d^2-3H_db_d(Q-Q_d)+\tfrac12\kappa_d(Q-Q_d)^2,\\
+ \K&=(1-W_c)K_D+W_cK_d,\qquad \B=b_d(Q-Q_d)W_c .
+\end{align}
+Above \(Q_R\), \(\B=0\). Match \(\K,\K_Q\) there and continue by prescribing \(\dd\ln\K_Q/\dd Q=(1-S(t))/[(Q-1)(1-(Q-1)^2)]+8S(t)\) for \(t=(Q-Q_R)/(1.99-Q_R)\in(0,1)\). Beyond that interval the logarithmic derivative is 8.
+
+For the local kinetic join take \(q=1+|Q-1|,\ q_a=1.001,\ q_b=1.01,\ d=q_b-q_a,\ \epsilon=10^{-6}\). Near \(Q=1\), set \(\B=0,\ \K=\kappa_m U(q)\). Put \(u_e(q)=1-\sqrt{1-(q-1)^2}\), \(g_R=u_e''(q)S((q-q_b+\epsilon)/\epsilon)\) and \(\phi_\theta(q)=b_0((q-q_a)/d)\exp(\theta(q-q_a)/d)\). On the join let \(G=g_R+c_\theta\phi_\theta\), choosing \(c_\theta>0,\theta\) by the two moments
+\[
+ \int_{q_a}^{q_b}G\,\dd q=u'_e(q_b),\qquad
+ \int_{q_a}^{q_b}(q_b-q)G\,\dd q=u_e(q_b).
+\]
+The weighted mean of \(q\) under \(\phi_\theta\) is strictly increasing with \(\theta\). These moments fix the constants and match the value and slope at the upper endpoint. Take \(U=0\) for \(q\le q_a\), \(U(q)=\int_{q_a}^q(q-r)G(r)\dd r\) for \(q_a<q<q_b\), and \(U=u_e\) in the adjacent unbraided region. The field values used here lie on the cosmological branch \(Q>Q_d\) or in a neighborhood of \(Q=1\).
+
+The spatial functions are
+\begin{align}
+ q_1&=251/250,\qquad q_2=1007/1000,\qquad
+ \Sigma_A=1-\tfrac{15}{16}S((Q-7/4)/(3/20)),\\
+ \nu&={\delta\over2\kappa_m}\{1+[1-S((q-q_1)/(q_2-q_1))]^3\},\\
+ \ell&={2-S((q-q_2)/(q_b-q_2))\over2\kappa_m},\qquad
+ \eta_R={1\over2\kappa_m},\qquad \tau_6={\delta^2\over\kappa_m^2}.
+\end{align}
+Set \(\gamma_N=G_N/G_*=1+1/s_N\). For a smooth tip, take \(t=(Y-\sigma^2)/(3\sigma^2)\) and \(\hat\mu(Y)=(1-S(t))\mu(\sigma)Y/\sigma^2+S(t)\mu(\sqrt Y)\). Then \(\mu_\sigma(Y)=\hat\mu(Y)+A_\sigma b_0(Y/(4\sigma^2))\), where \(A_\sigma\) makes \(\int_0^{4\sigma^2}[\mu_\sigma(Y)-\mu(\sqrt Y)]\dd Y=0\), and
+\[
+ J_\sigma(Y)=\int_0^Y[\mu_\sigma(y)/\gamma_N-1]\,\dd y .
+\]
+This prescription gives \(J'_\sigma(0)=-1\) exactly. It explains why acceleration measurements bring information absent from linear cosmology.
+
+\paragraph{Projection check.} Integration proceeds in both disk half-spaces along a straight physical ray at leading weak-field order. Symmetric differencing of the deflection at transverse steps \(10^{-4}b\) and \(5\,10^{-5}b\) changes the scaled cross signal by less than \(2.24\,10^{-9}\) arcsec in the 262 forecasts. Reflection and the face-on limit give separate checks. The numerical check tests the projection algorithm, not the assumed disk thickness, radial continuation or absence of a tidal environment.
+
 \begin{thebibliography}{99}\small
 \bibitem{Scherrer} R. J. Scherrer, Phys. Rev. Lett. \textbf{93}, 011301 (2004). \url{https://doi.org/10.1103/PhysRevLett.93.011301}
 \bibitem{braid} C. Deffayet, O. Pujol\`as, I. Sawicki and A. Vikman, JCAP \textbf{10}, 026 (2010). \url{https://doi.org/10.1088/1475-7516/2010/10/026}
@@ -1084,11 +1247,7 @@ The core cutoff in isotropic radius is 1.48 kpc for DDO 154 and 5.2175 kpc for N
 \bibitem{kuzmin} R. Brada and M. Milgrom, Mon. Not. R. Astron. Soc. \textbf{276}, 453--459 (1995). \url{https://arxiv.org/abs/astro-ph/9407071}
 \bibitem{sparc} F. Lelli, S. S. McGaugh and J. M. Schombert, Astron. J. \textbf{152}, 157 (2016). SPARC mass models. \url{https://arxiv.org/abs/1606.09251}
 \bibitem{kids} M. M. Brouwer et al., Astron. Astrophys. \textbf{650}, A113 (2021). KiDS-1000 isolated-lens profiles. \url{https://doi.org/10.1051/0004-6361/202040108}
-\bibitem{archive} M. A. Montenegro, Space-Clock Field Theory A, classical derivations, technical companion and numerical implementation. \url{https://github.com/mauromontenegro333/Space-Clock-Field-Theory-A}
 \bibitem{aest} C. Skordis and T. Z\l{}o\'snik, Phys. Rev. Lett. \textbf{127}, 161302 (2021). \url{https://doi.org/10.1103/PhysRevLett.127.161302}
-\bibitem{newarchive} M. A. Montenegro, SCFT-A Discover Space Revision, manuscript and replication archive. \url{https://github.com/mauromontenegro333/SCFT-A-Discover-Space-Revision}
-\bibitem{scftaoriginal} M. A. Montenegro, \emph{Space Clock Field Theory: A Single Metric Candidate for Dark Sector Unification}, preprint (2026). \url{https://www.preprints.org/manuscript/202609.1114}
-\bibitem{earlydual} M. A. Montenegro, \emph{Dual Time Cosmology: A Unified Framework and Comparison with \(\Lambda\)CDM}, preprint (2025). \url{https://doi.org/10.21203/rs.3.rs-7167213/v1}
 \bibitem{brownkuchar} J. D. Brown and K. V. Kucha\v r, Phys. Rev. D \textbf{51}, 5600 (1995). \url{https://doi.org/10.1103/PhysRevD.51.5600}
 \bibitem{isham} C. J. Isham, Canonical quantum gravity and the problem of time (1992). \url{https://arxiv.org/abs/gr-qc/9210011}
 \bibitem{lake} K. Lake, Phys. Rev. Lett. \textbf{92}, 051101 (2004). \url{https://doi.org/10.1103/PhysRevLett.92.051101}
@@ -1114,6 +1273,11 @@ The core cutoff in isotropic radius is 1.48 kpc for DDO 154 and 5.2175 kpc for N
 \bibitem{lihalos} P. Li, F. Lelli, S. McGaugh and J. Schombert, \emph{A comprehensive catalog of dark matter halo models for SPARC galaxies}, Astrophys. J. Suppl. \textbf{247}, 31 (2020). \url{https://arxiv.org/abs/2001.10538}
 \bibitem{mcquinnnoise} M. McQuinn, O. Zahn, M. Zaldarriaga, L. Hernquist and S. R. Furlanetto, Astrophys. J. \textbf{653}, 815--834 (2006). \url{https://doi.org/10.1086/505167}
 \bibitem{mondal21} R. Mondal and R. Barkana, \emph{Prospects for precision cosmology with the 21 cm signal from the dark ages}, Nat. Astron. (2023). \url{https://doi.org/10.1038/s41550-023-02057-y}
+
+\bibitem{riess} A. G. Riess et al., Observational evidence from supernovae for an accelerating universe and a cosmological constant, Astron. J. \textbf{116}, 1009 (1998). \url{https://doi.org/10.1086/300499}
+\bibitem{clowe} D. Clowe et al., A direct empirical proof of the existence of dark matter, Astrophys. J. Lett. \textbf{648}, L109 (2006). \url{https://doi.org/10.1086/508162}
+\bibitem{zhao} H. Zhao, An uneven vacuum energy fluid as \(\Lambda\), dark matter, MOND and lens, arXiv:0802.1775 (2008). \url{https://arxiv.org/abs/0802.1775}
+\bibitem{phantom} M. Milgrom, The shape of dark matter haloes of disc galaxies according to MOND, Mon. Not. R. Astron. Soc. \textbf{326}, 1261 (2001). \url{https://arxiv.org/abs/astro-ph/0101227}
 
 \end{thebibliography}
 \end{document}

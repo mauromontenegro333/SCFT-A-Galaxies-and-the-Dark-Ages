@@ -3,58 +3,42 @@
 **Mauro Alfonso Montenegro**  
 Cosmological and galactic tests of Space Clock Field Theory
 
-[Read the article](manuscript/main.pdf) · [Complete mathematical supplement, 222 pages](supplements/ESM_1_Complete_Mathematical_Supplement.pdf) · [Clock-embedding proofs, 8 pages](supplements/ESM_2_Clock_Embedding_Proofs.pdf)
+[Read the combined manuscript](manuscript/main.pdf) · [LaTeX source](manuscript/main.tex) · [Self-contained LaTeX ZIP](submission/Discover_Space_LaTeX.zip) · [Complete research download](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/download/v1.2.0/SCFT_A_Unified_Research.zip)
 
-[**Download all source code, analysis inputs and numerical outputs**](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip)
+The manuscript tests whether the charge of a single gravitational clock can cluster in the early universe, drive late-time acceleration and account for galaxy rotation and lensing. Its cosmological fits omit particle cold dark matter and a bare cosmological constant. Several kinetic profiles give similar primary microwave and distance likelihoods but predict different dark-age baryon velocities.
 
-Space Clock Field Theory proposes that one gravitational clock field supplies a clustering component and drives late-time accelerated expansion. This repository accompanies Mauro Alfonso Montenegro's tests of that proposal in a Research article prepared for *Discover Space*. It contains the current article, its two supplements, editable source and figures, the numerical results, and the inputs needed to reproduce the new calculations.
+In the isolated thin-disk calculation, an acceleration fitted to 120 SPARC rotation curves is within 0.425% of that fitted to seven KiDS lensing bins at a stellar mass-to-light ratio of 0.5. The residuals still reject the fitted lensing shape at the stated covariance. At fixed equatorial rotation, the paper derives a signed face-on deflection difference against a spherical halo, shows how a flattened source can reproduce the same metric, and derives an orbital-time bound on a low-rate galactic center. A galaxy held together for a full orbit by the cosmologically fitted clock, with its integrated lensing predicted from the same evolving spacetime, remains an open problem.
 
-## Findings
+## Manuscript and research materials
 
-Across 298 measured radii in 29 SPARC galaxies, the lens-calibrated isolated clock gives smaller whole-curve errors than the specified median NFW halo in 22 systems. Simple AQUAL closely reproduces the clock prediction. The fully cored halo gives the lowest aggregate error of the prescriptions tested on this sample. The cosmological primary scores for matched flat ΛCDM and the sharper clock profiles are very close. Changing the kinetic profile changes the predicted dark-age 21-cm velocity signal. The rotating galaxy construction gives initial data and a local optical response. Multi-orbit evolution and integrated lensing remain open.
-
-## Navigate the results
-
-| Contents | Location |
+| Material | Location |
 |---|---|
-| Article and 13 numbered figures | [PDF](manuscript/main.pdf) · [LaTeX](manuscript/main.tex) · [Figures](manuscript/figures) |
-| Journal upload | [LaTeX ZIP with all cited figures](submission/Discover_Space_LaTeX.zip) · [Abstract](submission/Abstract.txt) · [Cover letter](submission/Cover_Letter.pdf) |
-| Full mathematics | [Supplementary Information](supplements) |
-| Measured and predicted speeds at 3,137 radii in 149 galaxies | [Rotation curves](results/galaxies/observed_and_predicted_curves.csv) · [Scores and lensing residuals](results/galaxies) |
-| Cosmological fits and solver precision | [Matched comparison](results/profile/comparison.csv) |
-| Fixed and continuously varied profile forecasts | [128 fixed-profile forecasts](results/forecast/posterior.csv) · [64 joint draws](results/continuous/draws.csv) |
-| Galaxy initial data, symbolic identities and loop integrals | [Rotating cores](results/spin) · [Algebra](results/algebra) · [Quantum budget](results/radiative) |
-| Competing relativistic model and measurement forecast | [DBI checks](results/DBI) · [Array designs](results/survey) · [Time-history checks](results/histories) |
-| Solver outputs and cache | [Raw-file checksum index](data/Manifest.csv) · [Complete likelihood features in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip) |
-| Code, inputs and credits | [Analysis](code) · [All inputs in the research archive](https://github.com/mauromontenegro333/SCFT-A-Galaxies-and-the-Dark-Ages/releases/latest/download/SCFT_A_Discover_Space_Repository.zip) · [Upstream data sources](DATA_SOURCES.md) |
-| Verification | [Raw-output audit](results/verification.json) |
+| Main article, figures, abstract and source package | [PDF](manuscript/main.pdf) · [Editable source](manuscript/main.tex) · [Figures](manuscript/figures) · [Submission files](submission) |
+| Mathematical and clock-embedding supplements | [Complete mathematical supplement](supplements/ESM_1_Complete_Mathematical_Supplement.pdf) · [Clock-embedding proofs](supplements/ESM_2_Clock_Embedding_Proofs.pdf) |
+| Microwave, distance, 21-cm and galactic analyses | [Code](code) · [Results](results) · [Solver-output index](data/Manifest.csv) |
+| Disk deflections, inclined shear and isolated orbits | [Analysis](gravitational-clock/analysis) · [Numerical results](gravitational-clock/results) |
+| Rotation-to-lensing calibration | [Fitted scales](gravitational-clock/results/cross_calibration.csv) · [Bin residuals](gravitational-clock/results/cross_calibration_bins.csv) · [Measurement inputs](gravitational-clock/measurements) |
+| Clock-boundary test | [Radar bounds](gravitational-clock/results/radar_bounds.csv) · [Illustrative orbits](gravitational-clock/results/test_orbits.csv) |
+| Input provenance | [Cosmology and galaxy catalogs](DATA_SOURCES.md) · [Disk and lensing inputs](gravitational-clock/documentation/Data_Sources.md) |
 
-The 128 new fixed-profile forecasts, all 64 continuous-profile calculations, and their raw numerical outputs are included. The earlier forecast selection is tracked separately. Forty historical positions have recoverable coordinates and 88 have missing states. The two local DBI optimization searches retain the final physical solutions and line-search records. Their temporary spectra at optimizer stencils can be regenerated. The 222-page mathematical supplement incorporates earlier work as part of its derivation history.
+The repository preserves the gravitational-clock project's tracked files under `gravitational-clock/`. Its standalone article is available there. The article at `manuscript/main.pdf` is the combined publication. The research ZIP also includes the raw-data volumes, optimizer caches, technical inputs and numerical logs from both projects. Each analysis retains its own directory structure. The raw-data volumes have 2,554 indexed solver records. For an auxiliary forecast selection, 40 of 128 previously selected positions have identifiable coordinates. The archive documents the 88 missing positions and the separate complete forecast evaluations used in the article.
 
-## Use the files
+## Build and reproduce
 
-The manuscript ZIP is self-contained. Extract it and run pdfLaTeX on `SCFT_A_Dark_Matter_and_Dark_Energy.tex` until the references resolve. Upload the cover letter and supplementary PDFs separately in the journal portal. The author should review the final proof and complete the personal declarations in the submission system. [Discover Space submission guidelines](https://link.springer.com/journal/11038/submission-guidelines)
+To compile the combined article with TeX Live, run `latexmk -pdf main.tex` from `manuscript/`. The self-contained LaTeX ZIP also builds with `latexmk -pdf SCFT_A_Dark_Matter_and_Dark_Energy.tex` after extraction.
 
-Download and extract the complete research archive linked above to use the reproduction and verification commands below. The raw volumes, optimizer cache, run logs and required upstream inputs are distributed in that archive. All new measurements, result tables, figures and analysis scripts can also be browsed in this checkout.
+The fast galactic analysis runs directly from a checkout using Python and the dependencies in `gravitational-clock/requirements.txt`.
 
-To audit the saved spectra, use Python 3.12 and the pinned dependencies. The restore script reconstructs the raw results in place and verifies each digest. The verification script recomputes the comparison tables from the preserved data.
+```sh
+bash gravitational-clock/reproduce.sh
+```
 
-~~~sh
-python3 -m pip install -r requirements.txt
+To audit the stored solver products, extract the complete research ZIP, enter its top-level directory and run the following with the dependencies from `requirements.txt` installed.
+
+```sh
+sha256sum -c SHA256SUMS
 python3 code/restore_outputs.py
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 code/verify_results.py
-~~~
+```
 
-To rerun the numerical calculations in a new directory, install the pinned dependencies, a C/C++ toolchain, make, patch and TeX Live with latexmk. Then run the following command from the checkout.
-
-~~~sh
-WORKERS=4 sh reproduce.sh /tmp/scft-reproduction
-~~~
-
-The reproduction script builds the three CLASS variants from the pinned source, regenerates the new numerical products and figures, audits the results and compiles the manuscript. The manuscript is the editable journal version. Historical coordinates and calibration inputs required by the new calculations are retained under inputs. The full earlier release archives and superseded standalone articles are excluded. Survey data and third-party code retain their original attribution and applicable terms. The attached research archive contains every raw-data volume.
-
-To verify the files in the extracted full research archive, run the following command before restoring outputs.
-
-~~~sh
-sha256sum -c SHA256SUMS
-~~~
+To repeat the full numerical pipeline with a compiler and TeX Live, run `WORKERS=4 sh reproduce.sh /path/to/new-output` from the extracted research directory. The script builds the three CLASS variants, recomputes the cosmological results, runs the disk and lensing analysis, and typesets the combined manuscript. Survey data and third-party software retain their original attributions and terms.
